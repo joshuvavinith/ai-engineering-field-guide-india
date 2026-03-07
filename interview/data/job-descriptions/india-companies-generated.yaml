@@ -1,0 +1,1298 @@
+# India AI/Data Engineering — Job Descriptions
+# AUTO-GENERATED from real scraped job data.
+# Source: 378 real jobs from Naukri, Indeed, Glassdoor, Adzuna
+# DO NOT edit manually — re-run generate_job_descriptions.py
+
+- id: tcs-data-engineer-mid
+  company: TCS
+  company_type: service
+  company_blog: ''
+  title: Data Engineer
+  location: Bengaluru / Delhi NCR / Hyderabad
+  seniority: mid
+  experience_required: 3-7 years
+  jobs_analyzed: 7
+  data_sources:
+  - naukri_fresher
+  - naukri
+  skills:
+    required:
+    - Python
+    - Azure
+    - SQL
+    - AWS
+    - Data Pipeline
+    - GCP
+    - CI/CD
+    - Databricks
+    preferred:
+    - Apache Airflow
+    - LangChain
+    - LangGraph
+    - Apache Spark
+    - Scala
+    - Snowflake
+  role_distribution:
+    data_engineer: 3
+    data_analyst: 2
+    genai_engineer: 1
+    ml_engineer: 1
+  seniority_distribution:
+    mid: 6
+    senior: 1
+  reddit_signal: I have made this resume for mainly full-stack developer roles. So
+    I am currently in my 6th Sem of college and I am going to graduate in the next
+    summer. I have started to apply for campus placements as well as off-campus placements.
+    I believe my CV is decent as a fresher but I am still not landing a
+- id: benovymed-healthcare-data-scientist-fresher
+  company: Benovymed Healthcare
+  company_type: other
+  company_blog: ''
+  title: Data Scientist
+  location: Bengaluru / Delhi NCR
+  seniority: fresher
+  experience_required: 0+ years
+  jobs_analyzed: 6
+  data_sources:
+  - naukri_fresher
+  skills:
+    required:
+    - NumPy
+    - Python
+    - PyTorch
+    - Deep Learning
+    - Neural Networks
+    - NLP
+    - AWS
+    - Statistics
+    preferred: []
+  role_distribution:
+    data_scientist: 6
+  seniority_distribution:
+    fresher: 6
+- id: capgemini-data-engineer-junior
+  company: Capgemini
+  company_type: service
+  company_blog: ''
+  title: Data Engineer
+  location: Hyderabad / Bengaluru
+  seniority: junior
+  experience_required: 2-8 years
+  jobs_analyzed: 5
+  data_sources:
+  - naukri_fresher
+  - naukri
+  skills:
+    required:
+    - SQL
+    - Snowflake
+    - Apache Spark
+    - Python
+    - AWS
+    - Data Pipeline
+    - Redshift
+    - Scala
+    preferred:
+    - Java
+    - C++
+    - Bash
+    - Hive
+  role_distribution:
+    data_engineer: 4
+    data_analyst: 1
+  seniority_distribution:
+    junior: 4
+    senior: 1
+- id: exl-data-engineer-senior
+  company: EXL
+  company_type: service
+  company_blog: ''
+  title: Data Engineer
+  location: Delhi NCR / Bengaluru
+  seniority: senior
+  experience_required: 0-7 years
+  jobs_analyzed: 5
+  data_sources:
+  - adzuna
+  - naukri_fresher
+  - naukri
+  skills:
+    required:
+    - AWS
+    - SQL
+    - Data Pipeline
+    - Data Lake
+    - GCP
+    - BigQuery
+    preferred:
+    - Power BI
+    - Snowflake
+    - Redshift
+    - Data Warehouse
+    - S3
+    - Apache Spark
+  role_distribution:
+    data_engineer: 3
+    data_analyst: 1
+    data_scientist: 1
+  seniority_distribution:
+    senior: 2
+    mid: 2
+    fresher: 1
+- id: virtusa-data-analyst-mid
+  company: Virtusa
+  company_type: service
+  company_blog: ''
+  title: Data Analyst
+  location: Bengaluru / Hyderabad / Mumbai
+  seniority: mid
+  experience_required: 5-7 years
+  jobs_analyzed: 5
+  data_sources:
+  - naukri_fresher
+  - naukri
+  skills:
+    required:
+    - SQL
+    - Python
+    - Power BI
+    - AWS
+    - Azure
+    - Tableau
+    - Statistics
+    - Apache Spark
+    preferred:
+    - Java
+    - Jenkins
+    - Looker
+    - R
+    - Snowflake
+    - Redshift
+  role_distribution:
+    data_analyst: 4
+    data_engineer: 1
+  seniority_distribution:
+    mid: 3
+    senior: 2
+- id: barclays-data-engineer-junior
+  company: Barclays
+  company_type: gcc
+  company_blog: ''
+  title: Data Engineer
+  location: Pune / Delhi NCR / Bengaluru
+  seniority: junior
+  experience_required: 0-2 years
+  jobs_analyzed: 4
+  data_sources:
+  - naukri_fresher
+  - naukri
+  skills:
+    required:
+    - AWS
+    - SQL
+    - Apache Spark
+    - Data Pipeline
+    - Embeddings
+    - CI/CD
+    preferred:
+    - Python
+    - Apache Kafka
+    - Databricks
+    - Snowflake
+    - Redshift
+    - Hive
+  role_distribution:
+    data_engineer: 2
+    data_analyst: 2
+  seniority_distribution:
+    junior: 3
+    fresher: 1
+- id: easpire-technolabs-pvt-ltd-data-analyst-fresher
+  company: easpire technolabs pvt ltd
+  company_type: unicorn
+  company_blog: ''
+  title: Data Analyst
+  location: Ahmedabad / Bengaluru / Mumbai
+  seniority: fresher
+  experience_required: 0+ years
+  jobs_analyzed: 4
+  data_sources:
+  - naukri_fresher
+  skills:
+    required:
+    - SQL
+    - Tableau
+    - Power BI
+    - Excel
+    - Statistics
+    preferred:
+    - Looker
+    - Python
+    - PyTorch
+    - Pandas
+    - NumPy
+    - TensorFlow
+  role_distribution:
+    data_analyst: 3
+    data_scientist: 1
+  seniority_distribution:
+    fresher: 4
+- id: accenture-data-engineer-junior
+  company: Accenture
+  company_type: gcc
+  company_blog: ''
+  title: Data Engineer
+  location: Bengaluru / Mumbai / Delhi NCR
+  seniority: junior
+  experience_required: 1-3 years
+  jobs_analyzed: 3
+  data_sources:
+  - naukri_fresher
+  - naukri
+  skills:
+    required:
+    - Python
+    - SQL
+    preferred:
+    - Java
+    - Data Pipeline
+    - AWS
+    - Python
+    - Deep Learning
+  role_distribution:
+    data_engineer: 1
+    data_analyst: 1
+    data_scientist: 1
+  seniority_distribution:
+    junior: 2
+    mid: 1
+- id: aryaxai-ml-engineer-mid
+  company: AryaXAI
+  company_type: startup
+  company_blog: ''
+  title: Ml Engineer
+  location: Mumbai
+  seniority: mid
+  experience_required: 0-5 years
+  jobs_analyzed: 3
+  data_sources:
+  - indeed_fresher
+  skills:
+    required:
+    - PyTorch
+    - TensorFlow
+    - Deep Learning
+    preferred:
+    - MLOps
+    - Python
+    - LangChain
+    - LangGraph
+    - Agents
+    - React
+  role_distribution:
+    ml_engineer: 2
+    data_scientist: 1
+  seniority_distribution:
+    unknown: 3
+- id: cgi-data-analyst-senior
+  company: CGI
+  company_type: service
+  company_blog: ''
+  title: Data Analyst
+  location: Hyderabad / Bengaluru
+  seniority: senior
+  experience_required: 6-10 years
+  jobs_analyzed: 3
+  data_sources:
+  - naukri_fresher
+  - naukri
+  skills:
+    required:
+    - Tableau
+    - Power BI
+    - SQL
+    - Data Pipeline
+    - AWS
+    - Apache Spark
+    preferred:
+    - Looker
+    - Statistics
+    - Airflow
+    - Apache Airflow
+    - dbt
+    - Databricks
+  role_distribution:
+    data_analyst: 2
+    data_engineer: 1
+  seniority_distribution:
+    senior: 2
+    staff: 1
+- id: infosys-data-analyst-mid
+  company: Infosys
+  company_type: service
+  company_blog: https://www.infosys.com/blogs
+  title: Data Analyst
+  location: Bengaluru
+  seniority: mid
+  experience_required: 5+ years
+  jobs_analyzed: 3
+  data_sources:
+  - naukri_fresher
+  - naukri
+  skills:
+    required:
+    - Python
+    preferred:
+    - Pandas
+    - NumPy
+    - Flask
+    - Django
+    - Statistics
+    - SQL
+  role_distribution:
+    data_analyst: 2
+    data_engineer: 1
+  seniority_distribution:
+    mid: 3
+  reddit_signal: I have made this resume for mainly full-stack developer roles. So
+    I am currently in my 6th Sem of college and I am going to graduate in the next
+    summer. I have started to apply for campus placements as well as off-campus placements.
+    I believe my CV is decent as a fresher but I am still not landing a
+- id: paytm-data-analyst-mid
+  company: Paytm
+  company_type: unicorn
+  company_blog: https://medium.com/paytm-tech
+  title: Data Analyst
+  location: Delhi NCR / Bengaluru
+  seniority: mid
+  experience_required: 0-5 years
+  jobs_analyzed: 3
+  data_sources:
+  - naukri_fresher
+  skills:
+    required:
+    - SQL
+    - Python
+    - Looker
+    preferred:
+    - Scala
+    - Apache Spark
+    - PyTorch
+    - TensorFlow
+    - Scikit-learn
+    - Deep Learning
+  role_distribution:
+    data_analyst: 2
+    data_scientist: 1
+  seniority_distribution:
+    mid: 2
+    fresher: 1
+- id: walmart-data-engineer-junior
+  company: Walmart
+  company_type: gcc
+  company_blog: https://medium.com/walmartglobaltech
+  title: Data Engineer
+  location: Bengaluru / Chennai
+  seniority: junior
+  experience_required: 1-2 years
+  jobs_analyzed: 3
+  data_sources:
+  - naukri_fresher
+  - naukri
+  skills:
+    required:
+    - Python
+    - Data Warehouse
+    - GCP
+    - Java
+    - Scala
+    - Apache Spark
+    - Apache Kafka
+    - Apache Airflow
+    preferred:
+    - SQL
+    - MLOps
+    - Statistics
+  role_distribution:
+    data_engineer: 2
+    data_scientist: 1
+  seniority_distribution:
+    junior: 3
+- id: 360digitmg-ml-engineer-mid
+  company: 360DigiTMG
+  company_type: other
+  company_blog: ''
+  title: Ml Engineer
+  location: Hyderabad
+  seniority: mid
+  experience_required: 3+ years
+  jobs_analyzed: 2
+  data_sources:
+  - naukri_fresher
+  skills:
+    required:
+    - SQL
+    - AWS
+    - GCP
+    - CI/CD
+    - Statistics
+    - Python
+    - Java
+    - PyTorch
+    preferred: []
+  role_distribution:
+    ml_engineer: 1
+    data_analyst: 1
+  seniority_distribution:
+    mid: 2
+- id: amazon-data-engineer-junior
+  company: Amazon
+  company_type: faang
+  company_blog: https://developer.amazon.com/blogs
+  title: Data Engineer
+  location: Hyderabad
+  seniority: junior
+  experience_required: 1-3 years
+  jobs_analyzed: 2
+  data_sources:
+  - naukri_fresher
+  skills:
+    required:
+    - SQL
+    - Data Pipeline
+    - AWS
+    - Scala
+    - Python
+    - Apache Spark
+    - Hive
+    - Computer Vision
+    preferred: []
+  role_distribution:
+    data_engineer: 1
+    data_analyst: 1
+  seniority_distribution:
+    junior: 1
+    mid: 1
+  reddit_signal: 50LPA and 1 Cr PA salary income tax data According to income tax
+    data in FY 2022-23 (AY 2023-24) the number of people earning through salary (salary
+    only data) more than 50 lpa - 4,50,000 more than 1 Cr per year - 1,17,000 Estimate
+    how many of these are SDE (e.g., mid level senior, Engineering Manag
+- id: amgen-inc-data-engineer-junior
+  company: Amgen Inc
+  company_type: other
+  company_blog: ''
+  title: Data Engineer
+  location: Hyderabad
+  seniority: junior
+  experience_required: 2-5 years
+  jobs_analyzed: 2
+  data_sources:
+  - naukri_fresher
+  skills:
+    required:
+    - Python
+    - Databricks
+    - SQL
+    - Apache Spark
+    - Data Pipeline
+    - AWS
+    - Airflow
+    - Apache Airflow
+    preferred: []
+  role_distribution:
+    data_engineer: 2
+  seniority_distribution:
+    junior: 1
+    mid: 1
+- id: analytics-vidhya-data-scientist-junior
+  company: Analytics Vidhya
+  company_type: other
+  company_blog: ''
+  title: Data Scientist
+  location: India
+  seniority: junior
+  experience_required: 0-5 years
+  jobs_analyzed: 2
+  data_sources:
+  - indeed_fresher
+  skills:
+    required:
+    - Python
+    - Deep Learning
+    - Computer Vision
+    - NLP
+    preferred: []
+  role_distribution:
+    data_scientist: 2
+  seniority_distribution:
+    junior: 1
+    mid: 1
+- id: beta-ai-genai-engineer-fresher
+  company: BETA AI
+  company_type: other
+  company_blog: ''
+  title: Genai Engineer
+  location: Hyderabad
+  seniority: fresher
+  experience_required: 0+ years
+  jobs_analyzed: 2
+  data_sources:
+  - naukri_fresher
+  skills:
+    required:
+    - Python
+    - OpenAI API
+    - OpenAI
+    - TensorFlow
+    - Deep Learning
+    - NLP
+    preferred: []
+  role_distribution:
+    genai_engineer: 2
+  seniority_distribution:
+    fresher: 2
+- id: billions-united-data-engineer-fresher
+  company: Billions United
+  company_type: other
+  company_blog: ''
+  title: Data Engineer
+  location: Bengaluru
+  seniority: fresher
+  experience_required: 0+ years
+  jobs_analyzed: 2
+  data_sources:
+  - naukri_fresher
+  skills:
+    required:
+    - SQL
+    - scikit-learn
+    - NumPy
+    - GCP
+    - Python
+    - JavaScript
+    - PyTorch
+    - Scikit-learn
+    preferred: []
+  role_distribution:
+    data_engineer: 1
+    data_analyst: 1
+  seniority_distribution:
+    fresher: 2
+- id: blubridge-ml-engineer-fresher
+  company: Blubridge
+  company_type: other
+  company_blog: ''
+  title: Ml Engineer
+  location: Chennai
+  seniority: fresher
+  experience_required: 0+ years
+  jobs_analyzed: 2
+  data_sources:
+  - naukri_fresher
+  skills:
+    required:
+    - Python
+    - Java
+    - C++
+    - Model Training
+    - Statistics
+    - A/B Testing
+    - TensorFlow
+    preferred: []
+  role_distribution:
+    ml_engineer: 2
+  seniority_distribution:
+    fresher: 2
+- id: cami-ai-data-engineer-mid
+  company: Cami.AI
+  company_type: other
+  company_blog: ''
+  title: Data Engineer
+  location: Kochi
+  seniority: mid
+  experience_required: 0-5 years
+  jobs_analyzed: 2
+  data_sources:
+  - indeed_fresher
+  skills:
+    required:
+    - Python
+    - JavaScript
+    - Apache Spark
+    - Delta Lake
+    - AWS
+    - SageMaker
+    - DynamoDB
+    - REST API
+    preferred: []
+  role_distribution:
+    data_engineer: 2
+  seniority_distribution:
+    unknown: 1
+    fresher: 1
+- id: cargill-data-analyst-junior
+  company: Cargill
+  company_type: other
+  company_blog: ''
+  title: Data Analyst
+  location: Bengaluru
+  seniority: junior
+  experience_required: 2-12 years
+  jobs_analyzed: 2
+  data_sources:
+  - naukri_fresher
+  - naukri
+  skills:
+    required:
+    - Statistics
+    preferred: []
+  role_distribution:
+    data_analyst: 1
+    data_engineer: 1
+  seniority_distribution:
+    junior: 1
+    staff: 1
+- id: cognizant-ml-engineer-mid
+  company: Cognizant
+  company_type: service
+  company_blog: ''
+  title: Ml Engineer
+  location: Chennai / Bengaluru
+  seniority: mid
+  experience_required: 4+ years
+  jobs_analyzed: 2
+  data_sources:
+  - naukri_fresher
+  skills:
+    required:
+    - SQL
+    - Apache Spark
+    - Azure
+    - Python
+    - PyTorch
+    - TensorFlow
+    - Deep Learning
+    - NLP
+    preferred: []
+  role_distribution:
+    ml_engineer: 1
+    data_analyst: 1
+  seniority_distribution:
+    mid: 2
+- id: continental-data-engineer-fresher
+  company: Continental
+  company_type: other
+  company_blog: ''
+  title: Data Engineer
+  location: Bengaluru
+  seniority: fresher
+  experience_required: 0+ years
+  jobs_analyzed: 2
+  data_sources:
+  - naukri_fresher
+  skills:
+    required:
+    - Python
+    - SQL
+    preferred: []
+  role_distribution:
+    data_engineer: 2
+  seniority_distribution:
+    fresher: 2
+- id: crisil-data-analyst-fresher
+  company: Crisil
+  company_type: other
+  company_blog: ''
+  title: Data Analyst
+  location: Mumbai
+  seniority: fresher
+  experience_required: 0+ years
+  jobs_analyzed: 2
+  data_sources:
+  - naukri_fresher
+  skills:
+    required:
+    - Python
+    - SQL
+    - Flask
+    - Django
+    preferred: []
+  role_distribution:
+    data_analyst: 2
+  seniority_distribution:
+    fresher: 2
+- id: doordash-india-data-engineer-senior
+  company: DoorDash India
+  company_type: other
+  company_blog: ''
+  title: Data Engineer
+  location: Hyderabad
+  seniority: senior
+  experience_required: 0-5 years
+  jobs_analyzed: 2
+  data_sources:
+  - indeed_fresher
+  skills:
+    required:
+    - Python
+    - SQL
+    - Scala
+    - Apache Spark
+    - Apache Airflow
+    - Data Pipeline
+    - Data Lake
+    - Excel
+    preferred: []
+  role_distribution:
+    data_engineer: 2
+  seniority_distribution:
+    senior: 1
+    staff: 1
+- id: ey-data-analyst-mid
+  company: EY
+  company_type: gcc
+  company_blog: ''
+  title: Data Analyst
+  location: Bengaluru
+  seniority: mid
+  experience_required: 3-10 years
+  jobs_analyzed: 2
+  data_sources:
+  - naukri_fresher
+  - naukri
+  skills:
+    required:
+    - Databricks
+    - Azure
+    - Snowflake
+    - Data Lake
+    - SQL
+    - Power BI
+    - Apache Spark
+    preferred: []
+  role_distribution:
+    data_analyst: 1
+    data_engineer: 1
+  seniority_distribution:
+    mid: 1
+    staff: 1
+- id: eduitalent-co-genai-engineer-junior
+  company: EduITalent Co.
+  company_type: other
+  company_blog: ''
+  title: Genai Engineer
+  location: Hyderabad / Remote
+  seniority: junior
+  experience_required: 1+ years
+  jobs_analyzed: 2
+  data_sources:
+  - naukri
+  skills:
+    required:
+    - Python
+    - LangChain
+    - RAG
+    - AWS
+    - LLM
+    - Vector Database
+    - Docker
+    - FastAPI
+    preferred: []
+  role_distribution:
+    genai_engineer: 2
+  seniority_distribution:
+    junior: 2
+- id: fractal-analytics-data-engineer-junior
+  company: Fractal Analytics
+  company_type: other
+  company_blog: ''
+  title: Data Engineer
+  location: Bengaluru
+  seniority: junior
+  experience_required: 2-3 years
+  jobs_analyzed: 2
+  data_sources:
+  - naukri_fresher
+  - naukri
+  skills:
+    required:
+    - Python
+    - SQL
+    - Apache Spark
+    - Databricks
+    - Azure
+    - CI/CD
+    - GitHub Actions
+    - Java
+    preferred: []
+  role_distribution:
+    data_engineer: 2
+  seniority_distribution:
+    junior: 1
+    mid: 1
+- id: genpact-data-scientist-staff
+  company: Genpact
+  company_type: service
+  company_blog: ''
+  title: Data Scientist
+  location: Bengaluru
+  seniority: staff
+  experience_required: 8-12 years
+  jobs_analyzed: 2
+  data_sources:
+  - naukri
+  skills:
+    required:
+    - Python
+    - SQL
+    - Apache Spark
+    - MLOps
+    - RAG
+    - OpenAI
+    - AWS
+    - Azure
+    preferred: []
+  role_distribution:
+    data_scientist: 2
+  seniority_distribution:
+    staff: 1
+    senior: 1
+- id: godigi-infotech-data-analyst-mid
+  company: Godigi Infotech
+  company_type: other
+  company_blog: ''
+  title: Data Analyst
+  location: Pune
+  seniority: mid
+  experience_required: 0+ years
+  jobs_analyzed: 2
+  data_sources:
+  - naukri_fresher
+  skills:
+    required:
+    - Tableau
+    - Power BI
+    - PostgreSQL
+    - Python
+    - JavaScript
+    - AWS
+    - Azure
+    - GCP
+    preferred: []
+  role_distribution:
+    data_analyst: 2
+  seniority_distribution:
+    unknown: 1
+    fresher: 1
+- id: han-digital-solution-genai-engineer-junior
+  company: Han Digital Solution
+  company_type: other
+  company_blog: ''
+  title: Genai Engineer
+  location: Bengaluru
+  seniority: junior
+  experience_required: 1+ years
+  jobs_analyzed: 2
+  data_sources:
+  - naukri_fresher
+  skills:
+    required:
+    - Python
+    - SQL
+    - Java
+    - React
+    preferred: []
+  role_distribution:
+    genai_engineer: 1
+    data_analyst: 1
+  seniority_distribution:
+    junior: 2
+- id: ibm-data-scientist-mid
+  company: IBM
+  company_type: other
+  company_blog: ''
+  title: Data Scientist
+  location: Bengaluru / Hyderabad
+  seniority: mid
+  experience_required: 3-5 years
+  jobs_analyzed: 2
+  data_sources:
+  - naukri_fresher
+  - naukri
+  skills:
+    required:
+    - Python
+    - Statistics
+    - Tableau
+    - Hive
+    - NLP
+    - Apache Spark
+    - Java
+    - PyTorch
+    preferred: []
+  role_distribution:
+    data_scientist: 2
+  seniority_distribution:
+    mid: 2
+- id: impronics-digitech-private-limited-ml-engineer-junior
+  company: IMPRONICS DIGITECH PRIVATE LIMITED
+  company_type: other
+  company_blog: ''
+  title: Ml Engineer
+  location: India
+  seniority: junior
+  experience_required: 0-5 years
+  jobs_analyzed: 2
+  data_sources:
+  - indeed_fresher
+  skills:
+    required:
+    - Python
+    - SQL
+    - Apache Spark
+    - PyTorch
+    - TensorFlow
+    - Scikit-learn
+    - Computer Vision
+    - NLP
+    preferred: []
+  role_distribution:
+    ml_engineer: 1
+    genai_engineer: 1
+  seniority_distribution:
+    junior: 1
+    senior: 1
+- id: indium-software-data-engineer-junior
+  company: Indium Software
+  company_type: other
+  company_blog: ''
+  title: Data Engineer
+  location: Chennai / Remote
+  seniority: junior
+  experience_required: 1-2 years
+  jobs_analyzed: 2
+  data_sources:
+  - naukri_fresher
+  skills:
+    required:
+    - Python
+    - SQL
+    - Apache Spark
+    - Apache Kafka
+    - Apache Airflow
+    - AWS
+    - Azure
+    - GCP
+    preferred: []
+  role_distribution:
+    data_engineer: 2
+  seniority_distribution:
+    junior: 2
+- id: insight-global-data-engineer-mid
+  company: Insight Global
+  company_type: other
+  company_blog: ''
+  title: Data Engineer
+  location: Hyderabad
+  seniority: mid
+  experience_required: 0-5 years
+  jobs_analyzed: 2
+  data_sources:
+  - adzuna
+  skills:
+    required:
+    - Apache Spark
+    - Java
+    - Python
+    - SQL
+    - Databricks
+    - Azure
+    - Data Pipeline
+    preferred: []
+  role_distribution:
+    data_engineer: 2
+  seniority_distribution:
+    unknown: 1
+    mid: 1
+- id: kpi-partners-data-engineer-mid
+  company: KPI Partners
+  company_type: other
+  company_blog: ''
+  title: Data Engineer
+  location: Bengaluru
+  seniority: mid
+  experience_required: 8+ years
+  jobs_analyzed: 2
+  data_sources:
+  - adzuna
+  - naukri
+  skills:
+    required:
+    - Python
+    - SQL
+    - Airflow
+    - Apache Spark
+    - Databricks
+    - AWS
+    - Apache Airflow
+    - LangChain
+    preferred: []
+  role_distribution:
+    data_engineer: 1
+    genai_engineer: 1
+  seniority_distribution:
+    unknown: 1
+    senior: 1
+- id: l-t-technology-services-data-engineer-mid
+  company: L&T Technology Services
+  company_type: other
+  company_blog: ''
+  title: Data Engineer
+  location: Bengaluru
+  seniority: mid
+  experience_required: 0-5 years
+  jobs_analyzed: 2
+  data_sources:
+  - adzuna
+  skills:
+    required:
+    - Python
+    - SQL
+    - Apache Spark
+    - Tableau
+    - Java
+    - Scala
+    - AWS
+    - GCP
+    preferred: []
+  role_distribution:
+    data_engineer: 2
+  seniority_distribution:
+    unknown: 2
+- id: leading-client-data-analyst-mid
+  company: Leading Client
+  company_type: other
+  company_blog: ''
+  title: Data Analyst
+  location: Bengaluru
+  seniority: mid
+  experience_required: 4-6 years
+  jobs_analyzed: 2
+  data_sources:
+  - naukri_fresher
+  - naukri
+  skills:
+    required:
+    - SQL
+    - Fine-tuning
+    - MySQL
+    - Docker
+    - Apache Spark
+    - Databricks
+    - Pandas
+    - NumPy
+    preferred: []
+  role_distribution:
+    data_analyst: 1
+    genai_engineer: 1
+  seniority_distribution:
+    mid: 1
+    senior: 1
+- id: legistify-data-analyst-fresher
+  company: Legistify
+  company_type: other
+  company_blog: ''
+  title: Data Analyst
+  location: Delhi NCR
+  seniority: fresher
+  experience_required: 0+ years
+  jobs_analyzed: 2
+  data_sources:
+  - naukri_fresher
+  skills:
+    required:
+    - Python
+    - Data Warehouse
+    preferred: []
+  role_distribution:
+    data_analyst: 2
+  seniority_distribution:
+    fresher: 2
+- id: msci-services-data-engineer-junior
+  company: MSCI Services
+  company_type: other
+  company_blog: ''
+  title: Data Engineer
+  location: Pune / Mumbai
+  seniority: junior
+  experience_required: 1+ years
+  jobs_analyzed: 2
+  data_sources:
+  - naukri_fresher
+  skills:
+    required:
+    - Python
+    - SQL
+    - CI/CD
+    - Azure
+    - Java
+    - Scala
+    - JavaScript
+    - C++
+    preferred: []
+  role_distribution:
+    data_engineer: 2
+  seniority_distribution:
+    junior: 2
+- id: nagarro-data-analyst-staff
+  company: Nagarro
+  company_type: other
+  company_blog: ''
+  title: Data Analyst
+  location: India
+  seniority: staff
+  experience_required: 0-5 years
+  jobs_analyzed: 2
+  data_sources:
+  - indeed_fresher
+  skills:
+    required:
+    - Python
+    - SQL
+    preferred: []
+  role_distribution:
+    data_analyst: 1
+    ml_engineer: 1
+  seniority_distribution:
+    staff: 2
+- id: niit-learning-systems-genai-engineer-fresher
+  company: Niit Learning Systems
+  company_type: service
+  company_blog: ''
+  title: Genai Engineer
+  location: Delhi NCR
+  seniority: fresher
+  experience_required: 0+ years
+  jobs_analyzed: 2
+  data_sources:
+  - naukri_fresher
+  skills:
+    required:
+    - Excel
+    - A/B Testing
+    preferred: []
+  role_distribution:
+    genai_engineer: 2
+  seniority_distribution:
+    fresher: 2
+- id: optimspace-data-analyst-fresher
+  company: Optimspace
+  company_type: other
+  company_blog: ''
+  title: Data Analyst
+  location: Remote
+  seniority: fresher
+  experience_required: 0-5 years
+  jobs_analyzed: 2
+  data_sources:
+  - indeed_fresher
+  skills:
+    required:
+    - SQL
+    - Excel
+    - Python
+    - Tableau
+    - Power BI
+    preferred: []
+  role_distribution:
+    data_analyst: 2
+  seniority_distribution:
+    fresher: 2
+- id: prismforce-private-limited-data-scientist-mid
+  company: Prismforce Private Limited
+  company_type: other
+  company_blog: ''
+  title: Data Scientist
+  location: Bengaluru
+  seniority: mid
+  experience_required: 0-5 years
+  jobs_analyzed: 2
+  data_sources:
+  - indeed_fresher
+  skills:
+    required:
+    - Python
+    - PyTorch
+    - TensorFlow
+    - Deep Learning
+    - NLP
+    - OpenAI
+    - Hugging Face
+    - Statistics
+    preferred: []
+  role_distribution:
+    data_scientist: 1
+    genai_engineer: 1
+  seniority_distribution:
+    unknown: 1
+    mid: 1
+- id: tech-mahindra-data-analyst-junior
+  company: Tech Mahindra
+  company_type: service
+  company_blog: ''
+  title: Data Analyst
+  location: Bengaluru
+  seniority: junior
+  experience_required: 2-9 years
+  jobs_analyzed: 2
+  data_sources:
+  - naukri_fresher
+  - naukri
+  skills:
+    required:
+    - Python
+    - SQL
+    - Power BI
+    - Statistics
+    - Scikit-learn
+    - XGBoost
+    - LightGBM
+    - Feature Engineering
+    preferred: []
+  role_distribution:
+    data_analyst: 1
+    data_scientist: 1
+  seniority_distribution:
+    junior: 1
+    senior: 1
+  reddit_signal: I have made this resume for mainly full-stack developer roles. So
+    I am currently in my 6th Sem of college and I am going to graduate in the next
+    summer. I have started to apply for campus placements as well as off-campus placements.
+    I believe my CV is decent as a fresher but I am still not landing a
+- id: winzo-data-engineer-mid
+  company: WinZO
+  company_type: other
+  company_blog: ''
+  title: Data Engineer
+  location: Delhi NCR
+  seniority: mid
+  experience_required: 0-5 years
+  jobs_analyzed: 2
+  data_sources:
+  - indeed_fresher
+  skills:
+    required:
+    - Python
+    - SQL
+    - Java
+    - Scala
+    - Bash
+    - Apache Spark
+    - Apache Kafka
+    - Hive
+    preferred: []
+  role_distribution:
+    data_engineer: 1
+    data_scientist: 1
+  seniority_distribution:
+    unknown: 2

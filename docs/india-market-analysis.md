@@ -207,7 +207,7 @@ Unique companies: **320**
 
 Minimum requirements, education, experience, and key skills by role.
 
-### Data Engineer: 143 jobs (33.9%)
+### Data Engineer: 144 jobs (34.1%)
 
 **Seniority breakdown:**
 
@@ -215,7 +215,7 @@ Minimum requirements, education, experience, and key skills by role.
 |-------|-----:|-------------|-------------------|
 | fresher | 10 | 0–1 yrs | ₹4–8 |
 | junior | 40 | 1–3 yrs | ₹8–15 |
-| mid | 30 | 3–6 yrs | ₹15–28 |
+| mid | 31 | 3–6 yrs | ₹15–28 |
 | senior | 12 | 6–10 yrs | ₹28–50 |
 | staff | 5 | 10+ yrs | ₹50–90 |
 
@@ -223,8 +223,8 @@ Minimum requirements, education, experience, and key skills by role.
 
 - PhD required/preferred: 0 jobs (0%)
 - Masters (M.Tech/M.S.) required/preferred: 20 jobs (14%)
-- Bachelors (B.Tech/BE) minimum: 48 jobs (34%)
-- Not specified (portfolio/skills-based): 75 jobs (52%)
+- Bachelors (B.Tech/BE) minimum: 48 jobs (33%)
+- Not specified (portfolio/skills-based): 76 jobs (53%)
 
 > **India market note:** B.Tech/BE accepted at most companies. M.Tech preferred at FAANG/GCC.
 
@@ -234,20 +234,20 @@ Minimum requirements, education, experience, and key skills by role.
 - Range: 0 – 12 years
 - Fresher/0-exp roles: 7 jobs
 - 1–3 yr roles: 46 jobs
-- 4–6 yr roles: 13 jobs
+- 4–6 yr roles: 14 jobs
 - 7–10 yr roles: 2 jobs
 - 10+ yr roles: 1 jobs
 
 **Must-have skills:**
 
-- r — 143 jobs (100%)
-- python — 90 jobs (63%)
-- sql — 88 jobs (62%)
+- r — 144 jobs (100%)
+- python — 91 jobs (63%)
+- sql — 89 jobs (62%)
 - scala — 83 jobs (58%)
-- data pipeline — 81 jobs (57%)
-- spark — 79 jobs (55%)
-- go — 63 jobs (44%)
-- aws — 60 jobs (42%)
+- data pipeline — 81 jobs (56%)
+- spark — 80 jobs (56%)
+- go — 64 jobs (44%)
+- aws — 61 jobs (42%)
 - azure — 55 jobs (38%)
 - etl — 54 jobs (38%)
 - airflow — 46 jobs (32%)
@@ -258,34 +258,34 @@ Minimum requirements, education, experience, and key skills by role.
 
 **Where these jobs are:**
 
-- other: 113 jobs (79%)
+- other: 113 jobs (78%)
 - unicorn: 10 jobs (7%)
 - gcc: 9 jobs (6%)
-- service: 8 jobs (6%)
+- service: 9 jobs (6%)
 - faang: 3 jobs (2%)
 
 **Top cities:** Bengaluru (64), Hyderabad (23), Remote (8), Delhi NCR (7)
 
 ---
 
-### Data Analyst: 98 jobs (23.2%)
+### Data Analyst: 117 jobs (27.7%)
 
 **Seniority breakdown:**
 
 | Level | Jobs | Typical Exp | Est. Salary (LPA) |
 |-------|-----:|-------------|-------------------|
-| fresher | 34 | 0–1 yrs | ₹3–6 |
-| junior | 28 | 1–3 yrs | ₹6–12 |
-| mid | 20 | 3–6 yrs | ₹12–22 |
+| fresher | 44 | 0–1 yrs | ₹3–6 |
+| junior | 30 | 1–3 yrs | ₹6–12 |
+| mid | 26 | 3–6 yrs | ₹12–22 |
 | senior | 8 | 6–10 yrs | ₹22–40 |
 | staff | 4 | 10+ yrs | ₹35–65 |
 
 **Education requirements:**
 
 - PhD required/preferred: 2 jobs (2%)
-- Masters (M.Tech/M.S.) required/preferred: 35 jobs (36%)
-- Bachelors (B.Tech/BE) minimum: 29 jobs (30%)
-- Not specified (portfolio/skills-based): 32 jobs (33%)
+- Masters (M.Tech/M.S.) required/preferred: 38 jobs (32%)
+- Bachelors (B.Tech/BE) minimum: 40 jobs (34%)
+- Not specified (portfolio/skills-based): 37 jobs (32%)
 
 > **India market note:** B.Tech/BE or BBA/B.Sc Statistics. MBA preferred for senior roles.
 
@@ -293,39 +293,101 @@ Minimum requirements, education, experience, and key skills by role.
 
 - Median minimum: 2 years
 - Range: 0 – 12 years
-- Fresher/0-exp roles: 23 jobs
-- 1–3 yr roles: 29 jobs
-- 4–6 yr roles: 17 jobs
+- Fresher/0-exp roles: 30 jobs
+- 1–3 yr roles: 32 jobs
+- 4–6 yr roles: 22 jobs
 - 7–10 yr roles: 5 jobs
 - 10+ yr roles: 1 jobs
 
 **Must-have skills:**
 
-- r — 98 jobs (100%)
-- sql — 62 jobs (63%)
-- excel — 61 jobs (62%)
-- go — 56 jobs (57%)
-- python — 40 jobs (41%)
-- power bi — 40 jobs (41%)
-- tableau — 32 jobs (33%)
-- statistics — 25 jobs (26%)
-- rag — 25 jobs (26%)
-- etl — 16 jobs (16%)
-- scala — 14 jobs (14%)
-- azure — 11 jobs (11%)
-- looker — 10 jobs (10%)
-- aws — 9 jobs (9%)
-- data warehouse — 8 jobs (8%)
+- r — 117 jobs (100%)
+- sql — 77 jobs (66%)
+- excel — 69 jobs (59%)
+- go — 69 jobs (59%)
+- python — 50 jobs (43%)
+- power bi — 40 jobs (34%)
+- tableau — 32 jobs (27%)
+- rag — 25 jobs (21%)
+- statistics — 25 jobs (21%)
+- scala — 18 jobs (15%)
+- etl — 16 jobs (14%)
+- azure — 12 jobs (10%)
+- aws — 11 jobs (9%)
+- mysql — 10 jobs (9%)
+- java — 10 jobs (9%)
 
 **Where these jobs are:**
 
-- other: 80 jobs (82%)
-- unicorn: 10 jobs (10%)
-- gcc: 6 jobs (6%)
-- faang: 1 jobs (1%)
-- service: 1 jobs (1%)
+- other: 95 jobs (81%)
+- unicorn: 10 jobs (9%)
+- gcc: 6 jobs (5%)
+- service: 4 jobs (3%)
+- faang: 2 jobs (2%)
 
-**Top cities:** Bengaluru (33), Delhi NCR (13), Mumbai (10), Hyderabad (10), Pune (9)
+**Top cities:** Bengaluru (39), Mumbai (14), Delhi NCR (14), Hyderabad (13), Pune (10)
+
+---
+
+### ML Engineer: 51 jobs (12.1%)
+
+**Seniority breakdown:**
+
+| Level | Jobs | Typical Exp | Est. Salary (LPA) |
+|-------|-----:|-------------|-------------------|
+| fresher | 7 | 0–1 yrs | ₹6–10 |
+| junior | 8 | 1–3 yrs | ₹10–18 |
+| mid | 18 | 3–6 yrs | ₹18–35 |
+| senior | 4 | 6–10 yrs | ₹35–60 |
+| staff | 6 | 10+ yrs | ₹60–100 |
+
+**Education requirements:**
+
+- PhD required/preferred: 2 jobs (4%)
+- Masters (M.Tech/M.S.) required/preferred: 9 jobs (18%)
+- Bachelors (B.Tech/BE) minimum: 19 jobs (37%)
+- Not specified (portfolio/skills-based): 21 jobs (41%)
+
+> **India market note:** B.Tech minimum. M.Tech or equivalent research exp strongly preferred.
+
+**Minimum experience (from job postings):**
+
+- Median minimum: 3 years
+- Range: 0 – 12 years
+- Fresher/0-exp roles: 6 jobs
+- 1–3 yr roles: 14 jobs
+- 4–6 yr roles: 10 jobs
+- 7–10 yr roles: 3 jobs
+- 10+ yr roles: 1 jobs
+
+**Must-have skills:**
+
+- r — 50 jobs (98%)
+- python — 45 jobs (88%)
+- go — 32 jobs (63%)
+- tensorflow — 31 jobs (61%)
+- pytorch — 29 jobs (57%)
+- scala — 19 jobs (37%)
+- sql — 19 jobs (37%)
+- aws — 18 jobs (35%)
+- rag — 17 jobs (33%)
+- docker — 15 jobs (29%)
+- azure — 14 jobs (27%)
+- kubernetes — 14 jobs (27%)
+- deep learning — 14 jobs (27%)
+- feature engineering — 14 jobs (27%)
+- llm — 12 jobs (24%)
+
+**Where these jobs are:**
+
+- other: 39 jobs (76%)
+- unicorn: 5 jobs (10%)
+- gcc: 2 jobs (4%)
+- faang: 2 jobs (4%)
+- startup: 2 jobs (4%)
+- service: 1 jobs (2%)
+
+**Top cities:** Bengaluru (28), Hyderabad (5), Chennai (4), Delhi NCR (2)
 
 ---
 
@@ -372,8 +434,8 @@ Minimum requirements, education, experience, and key skills by role.
 - deep learning — 17 jobs (34%)
 - scala — 16 jobs (32%)
 - aws — 16 jobs (32%)
-- tensorflow — 14 jobs (28%)
 - numpy — 14 jobs (28%)
+- tensorflow — 14 jobs (28%)
 - nlp — 14 jobs (28%)
 - scikit-learn — 12 jobs (24%)
 - mlops — 11 jobs (22%)
@@ -389,85 +451,23 @@ Minimum requirements, education, experience, and key skills by role.
 
 ---
 
-### ML Engineer: 49 jobs (11.6%)
+### GenAI / LLM Engineer: 47 jobs (11.1%)
 
 **Seniority breakdown:**
 
 | Level | Jobs | Typical Exp | Est. Salary (LPA) |
 |-------|-----:|-------------|-------------------|
-| fresher | 5 | 0–1 yrs | ₹6–10 |
-| junior | 8 | 1–3 yrs | ₹10–18 |
-| mid | 18 | 3–6 yrs | ₹18–35 |
-| senior | 4 | 6–10 yrs | ₹35–60 |
-| staff | 6 | 10+ yrs | ₹60–100 |
+| fresher | 12 | 0–1 yrs | ₹6–12 |
+| junior | 16 | 1–3 yrs | ₹12–22 |
+| mid | 10 | 3–6 yrs | ₹22–40 |
+| senior | 5 | 6–10 yrs | ₹40–70 |
 
 **Education requirements:**
 
-- PhD required/preferred: 2 jobs (4%)
-- Masters (M.Tech/M.S.) required/preferred: 8 jobs (16%)
-- Bachelors (B.Tech/BE) minimum: 19 jobs (39%)
-- Not specified (portfolio/skills-based): 20 jobs (41%)
-
-> **India market note:** B.Tech minimum. M.Tech or equivalent research exp strongly preferred.
-
-**Minimum experience (from job postings):**
-
-- Median minimum: 3 years
-- Range: 0 – 12 years
-- Fresher/0-exp roles: 4 jobs
-- 1–3 yr roles: 14 jobs
-- 4–6 yr roles: 10 jobs
-- 7–10 yr roles: 3 jobs
-- 10+ yr roles: 1 jobs
-
-**Must-have skills:**
-
-- r — 48 jobs (98%)
-- python — 44 jobs (90%)
-- tensorflow — 31 jobs (63%)
-- go — 31 jobs (63%)
-- pytorch — 29 jobs (59%)
-- sql — 19 jobs (39%)
-- scala — 19 jobs (39%)
-- aws — 18 jobs (37%)
-- rag — 17 jobs (35%)
-- docker — 15 jobs (31%)
-- feature engineering — 14 jobs (29%)
-- kubernetes — 14 jobs (29%)
-- deep learning — 14 jobs (29%)
-- azure — 14 jobs (29%)
-- ci/cd — 12 jobs (24%)
-
-**Where these jobs are:**
-
-- other: 37 jobs (76%)
-- unicorn: 5 jobs (10%)
-- gcc: 2 jobs (4%)
-- faang: 2 jobs (4%)
-- startup: 2 jobs (4%)
-- service: 1 jobs (2%)
-
-**Top cities:** Bengaluru (27), Hyderabad (5), Chennai (4), Delhi NCR (2)
-
----
-
-### GenAI / LLM Engineer: 34 jobs (8.1%)
-
-**Seniority breakdown:**
-
-| Level | Jobs | Typical Exp | Est. Salary (LPA) |
-|-------|-----:|-------------|-------------------|
-| fresher | 6 | 0–1 yrs | ₹6–12 |
-| junior | 14 | 1–3 yrs | ₹12–22 |
-| mid | 8 | 3–6 yrs | ₹22–40 |
-| senior | 4 | 6–10 yrs | ₹40–70 |
-
-**Education requirements:**
-
-- PhD required/preferred: 1 jobs (3%)
-- Masters (M.Tech/M.S.) required/preferred: 6 jobs (18%)
-- Bachelors (B.Tech/BE) minimum: 10 jobs (29%)
-- Not specified (portfolio/skills-based): 17 jobs (50%)
+- PhD required/preferred: 1 jobs (2%)
+- Masters (M.Tech/M.S.) required/preferred: 11 jobs (23%)
+- Bachelors (B.Tech/BE) minimum: 12 jobs (26%)
+- Not specified (portfolio/skills-based): 23 jobs (49%)
 
 > **India market note:** B.Tech accepted. Strong GitHub portfolio often outweighs degree.
 
@@ -475,38 +475,38 @@ Minimum requirements, education, experience, and key skills by role.
 
 - Median minimum: 2 years
 - Range: 0 – 8 years
-- Fresher/0-exp roles: 6 jobs
-- 1–3 yr roles: 19 jobs
-- 4–6 yr roles: 4 jobs
+- Fresher/0-exp roles: 12 jobs
+- 1–3 yr roles: 21 jobs
+- 4–6 yr roles: 6 jobs
 - 7–10 yr roles: 1 jobs
 - 10+ yr roles: 0 jobs
 
 **Must-have skills:**
 
-- r — 34 jobs (100%)
-- llm — 29 jobs (85%)
-- rag — 26 jobs (76%)
-- python — 23 jobs (68%)
-- go — 22 jobs (65%)
-- openai — 15 jobs (44%)
-- langchain — 15 jobs (44%)
-- vector database — 15 jobs (44%)
-- scala — 13 jobs (38%)
-- tensorflow — 11 jobs (32%)
-- pytorch — 11 jobs (32%)
-- fine-tuning — 10 jobs (29%)
-- fastapi — 9 jobs (26%)
-- hugging face — 9 jobs (26%)
-- aws — 9 jobs (26%)
+- r — 47 jobs (100%)
+- rag — 38 jobs (81%)
+- python — 30 jobs (64%)
+- llm — 29 jobs (62%)
+- go — 29 jobs (62%)
+- scala — 17 jobs (36%)
+- langchain — 16 jobs (34%)
+- openai — 16 jobs (34%)
+- vector database — 15 jobs (32%)
+- excel — 13 jobs (28%)
+- pytorch — 12 jobs (26%)
+- tensorflow — 12 jobs (26%)
+- aws — 11 jobs (23%)
+- azure — 10 jobs (21%)
+- fine-tuning — 10 jobs (21%)
 
 **Where these jobs are:**
 
-- other: 28 jobs (82%)
-- unicorn: 3 jobs (9%)
-- startup: 2 jobs (6%)
-- faang: 1 jobs (3%)
+- other: 41 jobs (87%)
+- unicorn: 3 jobs (6%)
+- startup: 2 jobs (4%)
+- faang: 1 jobs (2%)
 
-**Top cities:** Bengaluru (16), Hyderabad (7), Delhi NCR (6), Remote (1)
+**Top cities:** Bengaluru (21), Delhi NCR (10), Hyderabad (9), Chennai (2)
 
 ---
 
@@ -540,21 +540,21 @@ Minimum requirements, education, experience, and key skills by role.
 
 **Must-have skills:**
 
+- mlops — 7 jobs (100%)
 - r — 7 jobs (100%)
 - ci/cd — 7 jobs (100%)
-- mlops — 7 jobs (100%)
 - mlflow — 6 jobs (86%)
+- kubernetes — 5 jobs (71%)
 - docker — 5 jobs (71%)
 - python — 5 jobs (71%)
-- kubernetes — 5 jobs (71%)
 - kubeflow — 4 jobs (57%)
-- go — 3 jobs (43%)
-- databricks — 3 jobs (43%)
 - azure — 3 jobs (43%)
 - llm — 3 jobs (43%)
-- airflow — 2 jobs (29%)
-- azure ml — 2 jobs (29%)
+- databricks — 3 jobs (43%)
+- go — 3 jobs (43%)
 - rag — 2 jobs (29%)
+- jenkins — 2 jobs (29%)
+- aws — 2 jobs (29%)
 
 **Where these jobs are:**
 
@@ -604,29 +604,28 @@ What you need varies significantly by company type in India:
 
 ### Most accessible roles for freshers in India
 
-**Data Analyst** — 62 fresher/junior openings
-- Key skills needed: python (25), sql (37), excel (42), power bi (22), tableau (18), aws (3), docker (1), spark (2)
+**Data Analyst** — 74 fresher/junior openings
+- Key skills needed: python (33), sql (48), excel (46), power bi (22), tableau (18), aws (4), docker (2), spark (2)
 - Education: B.Tech/BE mostly sufficient
-- Education: M.Tech preferred
 
 **Data Engineer** — 50 fresher/junior openings
 - Key skills needed: python (38), sql (30), excel (23), power bi (3), tableau (5), aws (25), docker (5), spark (29)
 - Education: B.Tech/BE mostly sufficient
 
-**Other** — 28 fresher/junior openings
-- Key skills needed: python (17), sql (12), excel (9), aws (1), docker (1), pytorch (1), rag (7)
+**GenAI / LLM Engineer** — 28 fresher/junior openings
+- Key skills needed: python (18), sql (2), excel (8), aws (4), docker (3), spark (1), pytorch (6), langchain (10)
 - Education: B.Tech/BE mostly sufficient
 
 **Data Scientist** — 27 fresher/junior openings
 - Key skills needed: python (26), sql (13), excel (12), power bi (2), tableau (3), aws (11), spark (2), pytorch (11)
 - Education: B.Tech/BE mostly sufficient
 
-**GenAI / LLM Engineer** — 20 fresher/junior openings
-- Key skills needed: python (14), sql (1), excel (3), aws (4), docker (3), spark (1), pytorch (5), langchain (10)
+**ML Engineer** — 15 fresher/junior openings
+- Key skills needed: python (14), sql (6), excel (2), power bi (1), tableau (1), aws (4), docker (2), spark (3)
 - Education: B.Tech/BE mostly sufficient
 
-**ML Engineer** — 13 fresher/junior openings
-- Key skills needed: python (13), sql (6), excel (2), power bi (1), tableau (1), aws (4), docker (2), spark (3)
+**Other** — 6 fresher/junior openings
+- Key skills needed: python (4)
 - Education: B.Tech/BE mostly sufficient
 
 ### Learning Path for Indian Freshers (Prioritized)
