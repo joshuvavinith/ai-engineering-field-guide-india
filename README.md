@@ -1,144 +1,212 @@
-# 🇮🇳 AI Engineering Field Guide — India
+# 🇮🇳 India AI Engineering Field Guide
 
-Data-backed field guide to AI/ML/Data engineering roles, skills, and interviews in India.
+> A data-driven field guide for AI/Data engineering careers in India — built from real job postings, Reddit threads, HackerNews discussions, and Dev.to articles.
 
-Everything here is grounded in real data: actual job descriptions scraped and analyzed, verified salary ranges, real interview experiences from Indian companies, and hiring patterns unique to the Indian market.
-
-> Inspired by [alexeygrigorev/ai-engineering-field-guide](https://github.com/alexeygrigorev/ai-engineering-field-guide) — built from scratch for India.
+Inspired by [alexeygrigorev/ai-engineering-field-guide](https://github.com/alexeygrigorev/ai-engineering-field-guide) — India-specific fork with real scraped data.
 
 ---
 
-## Scope & Success Criteria
+## What's Inside
 
-| Parameter | Value |
-|-----------|-------|
-| Time window | Last 60–90 days of job postings |
-| Target size (MVP) | 300–800 jobs → grow to 1,500+ |
-| Regions | India (Metro / Non-metro tagged) |
-| Update cadence | Monthly reports |
+### 📊 Job Market Analysis
+Real data from **378 job postings** (Naukri, Indeed, Glassdoor, Adzuna) collected March 2026.
 
-### Role Taxonomy
+| Metric | Finding |
+|--------|---------|
+| #1 role in India | **Data Engineer** (unlike global where AI Engineer leads) |
+| Non-negotiable skills | **Python (64%)** and **SQL (52%)** |
+| Fastest growing pattern | **RAG — 30.8%** of postings |
+| Cloud leader | **AWS** > Azure > GCP |
+| Top city | **Bengaluru — 43%** of all jobs |
+| GenAI adoption | **37%** of roles work directly on AI/ML |
 
-| Role Family | Example Titles |
-|------------|---------------|
-| `ml-engineer` | ML Engineer, Machine Learning Engineer, AI Engineer |
-| `genai-engineer` | LLM Engineer, GenAI Engineer, Prompt Engineer |
-| `mlops-engineer` | MLOps Engineer, ML Platform Engineer, AI Infrastructure |
-| `data-scientist` | Data Scientist, Applied Scientist, Research Scientist |
-| `data-engineer` | Data Engineer, Analytics Engineer, ETL Engineer |
-| `data-analyst` | Data Analyst, Business Analyst (technical), BI Engineer |
+### 🗂️ Data Sources
+
+| Source | Items | Type |
+|--------|-------|------|
+| Naukri | 250 jobs | Job postings |
+| Indeed | 82 jobs | Job postings |
+| Glassdoor | 1 job | Job postings |
+| Adzuna | 45 jobs | Job postings |
+| Reddit (Arctic Shift) | 412 posts/comments | Interview experiences |
+| HackerNews | 67 items | Hiring + interviews |
+| Dev.to | 91 articles | Technical content |
 
 ---
 
 ## Repo Structure
 
 ```
-ai-engineering-field-guide-india/
-├── data/
-│   ├── raw/                  # Raw scraped JSON/JSONL (gitignored)
-│   └── processed/            # Cleaned + normalized Parquet/CSV
 ├── job-market/
-│   ├── notebooks/            # EDA and analysis notebooks
 │   ├── src/
-│   │   ├── collect/          # One collector per source
-│   │   ├── process/          # Cleaning, deduplication, normalization
-│   │   └── analyze/          # Skill extraction, role tagging
-│   ├── reports/              # Generated markdown + chart reports
-│   └── app/                  # Streamlit dashboard
-├── roles/                    # Role pages (data-backed)
-├── interviews/               # Interview prep by role
-├── projects/                 # Starter project templates
-├── docs/                     # Data sources, schema docs
-├── images/                   # Charts and screenshots
-├── Makefile                  # make collect / process / analyze / report
-├── requirements.txt
-├── CHANGELOG.md
-└── README.md
+│   │   ├── collect/          # All scrapers
+│   │   │   ├── collect_naukri.py
+│   │   │   ├── collect_indeed.py
+│   │   │   ├── collect_glassdoor.py
+│   │   │   ├── collect_adzuna.py
+│   │   │   ├── collect_reddit.py       # Arctic Shift API
+│   │   │   ├── collect_hackernews.py   # HN Firebase + Algolia
+│   │   │   ├── collect_devto.py        # Dev.to API
+│   │   │   └── collect_fresher.py      # Fresher/junior roles
+│   │   ├── process/
+│   │   │   └── process_jobs.py         # Dedup, seniority, role classification
+│   │   └── analyze/
+│   │       ├── reload_cache.py         # Load JD cache → parquet
+│   │       ├── skills_baseline.py      # Skill extraction
+│   │       ├── enrich_jobs.py          # Post-processing enrichment
+│   │       ├── fix_role_family.py      # Role classifier
+│   │       ├── normalize_titles.py     # Title cleaning
+│   │       ├── generate_report.py      # India market report
+│   │       └── generate_job_descriptions.py  # YAML from real data
+│   └── app/
+│       └── streamlit_app.py            # Interactive dashboard
+│
+├── interview/
+│   └── data/
+│       ├── sources/                    # Curated resources
+│       │   ├── india-sources.md        # Books, blogs, courses (India)
+│       │   └── devto-articles-*.md     # Auto-collected Dev.to articles
+│       ├── job-descriptions/           # Company hiring profiles
+│       │   ├── india-companies-generated.yaml   # Auto-generated from scraped data
+│       │   ├── india-companies-summary.md
+│       │   └── india-companies.yaml    # Hand-curated: Swiggy, Flipkart, Razorpay...
+│       └── research-exports/           # Raw interview data
+│           ├── india-interview-patterns.md
+│           ├── reddit/                 # Reddit interview experiences
+│           └── hackernews/             # HN interview experiences
+│
+├── data/
+│   ├── raw/                            # Raw scraped data (JSONL)
+│   │   ├── naukri/
+│   │   ├── indeed/
+│   │   ├── glassdoor/
+│   │   ├── adzuna/
+│   │   ├── reddit/
+│   │   ├── hackernews/
+│   │   └── devto/
+│   └── processed/
+│       ├── jobs.parquet
+│       ├── jobs_with_skills.parquet
+│       └── jd_cache/                   # Fetched job descriptions
+│
+└── docs/
+    ├── india-market-analysis.md        # Main report
+    └── charts/                         # Analysis charts (14 PNG files)
 ```
-
----
-
-## Milestones
-
-### Milestone 1 — MVP
-- [ ] Collect 300 jobs (Wellfound + company pages)
-- [ ] Baseline skill extraction (keyword matching)
-- [ ] Analysis notebook with charts
-- [ ] 3 role pages (ML Engineer, GenAI Engineer, Data Engineer)
-
-### Milestone 2 — Upgraded
-- [ ] LLM-based skill + seniority extraction
-- [ ] Better role taxonomy
-- [ ] Streamlit dashboard
-
-### Milestone 3 — Scale
-- [ ] 1,500+ jobs
-- [ ] Monthly report automation
-- [ ] Interview prep packs
-- [ ] Project starter templates
 
 ---
 
 ## Quick Start
 
-```bash
-# 1. Install dependencies
-pip install -r requirements.txt
+### Prerequisites
+```powershell
+python -m venv venv
+venv\Scripts\activate
+pip install playwright pandas pyarrow requests pyyaml matplotlib seaborn
+playwright install chromium
+```
 
-# 2. Collect jobs
-make collect
+### Run the full pipeline
 
-# 3. Process + clean
-make process
+```powershell
+# 1. Collect jobs
+python job-market\src\collect\collect_naukri.py
+python job-market\src\collect\collect_indeed.py
+python job-market\src\collect\collect_adzuna.py
+python job-market\src\collect\collect_fresher.py
 
-# 4. Run analysis
-make analyze
+# 2. Collect community data (no auth needed)
+python job-market\src\collect\collect_reddit.py
+python job-market\src\collect\collect_hackernews.py
+python job-market\src\collect\collect_devto.py
 
-# 5. Generate report
-make report
+# 3. Process
+python job-market\src\process\process_jobs.py
+python job-market\src\analyze\reload_cache.py
+python job-market\src\analyze\fix_role_family.py
+python job-market\src\analyze\enrich_jobs.py
 
-# 6. Launch dashboard
-make dashboard
+# 4. Generate outputs
+python job-market\src\analyze\generate_report.py
+python job-market\src\analyze\generate_job_descriptions.py
+
+# 5. Run dashboard
+streamlit run job-market\app\streamlit_app.py
+```
+
+### Fetch full job descriptions (slow, ~30 mins)
+```powershell
+python job-market\src\analyze\fetch_jd.py
 ```
 
 ---
 
-## Content
+## Key Findings
 
-### 📊 Job Market
-- [Data Sources](./docs/data_sources.md)
-- [India Job Market Report](./job-market/reports/) *(generated)*
+### Skills by Role (India, March 2026)
 
-### 🎯 Roles
-- [ML Engineer — India](./roles/ml-engineer-india.md)
-- [GenAI / LLM Engineer — India](./roles/genai-engineer-india.md)
-- [MLOps Engineer — India](./roles/mlops-engineer-india.md)
-- [Data Engineer — India](./roles/data-engineer-india.md)
-- [Data Scientist — India](./roles/data-scientist-india.md)
-- [Data Analyst — India](./roles/data-analyst-india.md)
+| Skill | Data Engineer | Data Analyst | ML Engineer | Data Scientist | GenAI Engineer |
+|-------|:---:|:---:|:---:|:---:|:---:|
+| Python | ✅ | ✅ | ✅ | ✅ | ✅ |
+| SQL | ✅ | ✅ | ⬜ | ✅ | ⬜ |
+| Apache Spark | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
+| Apache Kafka | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
+| AWS/Azure/GCP | ✅ | ⬜ | ✅ | ⬜ | ✅ |
+| PyTorch/TF | ⬜ | ⬜ | ✅ | ✅ | ⬜ |
+| RAG/LangChain | ⬜ | ⬜ | ⬜ | ⬜ | ✅ |
+| Power BI/Tableau | ⬜ | ✅ | ⬜ | ⬜ | ⬜ |
 
-### 🎤 Interview Prep
-- [ML Coding Rounds](./interviews/ml-coding-rounds.md)
-- [GenAI Take-Home Assignments](./interviews/genai-take-home.md)
-- [SQL + Python Round Patterns](./interviews/sql-python-rounds.md)
-- [System Design for AI](./interviews/ai-system-design.md)
+### India vs Global
 
-### 🗂️ Project Templates
-- [RAG on Indian Domain Dataset](./projects/rag-indian-domain/)
-- [RAG Evaluation Harness](./projects/rag-eval-harness/)
-- [Batch Inference Pipeline](./projects/batch-inference-pipeline/)
-- [ML Training Pipeline](./projects/ml-training-pipeline/)
+| Aspect | India | Global |
+|--------|-------|--------|
+| Most in-demand role | Data Engineer | AI Engineer |
+| Entry-level openings | High (63% of DA roles) | Low |
+| GenAI adoption | 37% | 55%+ |
+| Salary transparency | Very low | Moderate |
+| Remote work | ~10% | ~35% |
+| Top hiring company type | Service (TCS, Capgemini) | Product/Startup |
+
+### Company Types Hiring
+
+- **Service companies** (TCS, Infosys, Capgemini) — bulk of fresher hiring, structured growth
+- **GCCs** (Walmart, JPMorgan, Barclays) — best pay, US/UK work culture, 4-8 week process
+- **Unicorns** (Swiggy, Flipkart, Razorpay) — best tech stack, ownership culture, 2-3 week process
+- **Startups** (Krutrim, Sarvam, AryaXAI) — cutting-edge AI, ESOPs, fast hiring
+
+---
+
+## Interview Data
+
+Hand-curated + auto-collected interview experiences from:
+- **Reddit** — r/developersIndia, r/indianstartups (412 posts/comments)
+- **HackerNews** — "Who is hiring?" threads + Algolia search (67 items)
+- **Company profiles** — Swiggy, Flipkart, Razorpay, PhonePe, JPMorgan, TCS, Google India, Krutrim, Sarvam
+
+See [`interview/data/research-exports/`](interview/data/research-exports/) for full interview patterns.
 
 ---
 
 ## Contributing
 
-See [CONTRIBUTING.md](./CONTRIBUTING.md). Interview experiences and salary data especially welcome.
+Found a mistake? Know something that's changed? PRs welcome.
+
+- Add your interview experience → `interview/data/research-exports/`
+- Add a company profile → `interview/data/job-descriptions/india-companies.yaml`
+- Fix a skill mapping → `job-market/src/analyze/reload_cache.py`
 
 ---
 
-## About
+## Roadmap
 
-Built to be the go-to India-specific resource for AI/Data engineering careers — data-driven like the original field guide, but India-first.
+- [ ] Role pages: ML Engineer, GenAI Engineer, Data Scientist, MLOps
+- [ ] Interview prep guides per role
+- [ ] GitHub Pages public site
+- [ ] AmbitionBox scraper for India-specific interview reviews
+- [ ] Salary data from community submissions
+- [ ] Quarterly refresh automation
 
-⭐ Star to follow updates.
+---
+
+*Data collected March 2026. Re-run scrapers for fresh data.*  
+*Not affiliated with any job board or company mentioned.*
