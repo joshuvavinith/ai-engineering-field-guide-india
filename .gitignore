@@ -1,0 +1,24 @@
+﻿# Secrets
+.env
+*.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Data (too large for git)
+data/raw/
+data/processed/
+*.parquet
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Grok responses
+_work-in-progress/
