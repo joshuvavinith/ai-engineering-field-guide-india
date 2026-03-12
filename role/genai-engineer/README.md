@@ -10,11 +10,11 @@ GenAI Engineers build applications powered by LLMs — chatbots, RAG systems, AI
 
 | Metric | Value |
 |--------|-------|
-| Job postings analysed | **41** (India, March 2026) |
-| Entry-level openings | **56%** of postings |
+| Job postings analysed | **636** (India, March 2026) |
+| Entry-level openings | **4%** of postings |
 | Median experience required | **2.0 years** |
 | Experience range seen | 0–8 years |
-| Top hiring city | **Bengaluru** (39% of roles) |
+| Top hiring city | **Bengaluru** (27% of roles) |
 | Also called | LLM Engineer, AI Engineer, Prompt Engineer |
 | Don't confuse with | ML Engineer (classical ML focus) or Research Engineer (model training) |
 
@@ -22,33 +22,15 @@ GenAI Engineers build applications powered by LLMs — chatbots, RAG systems, AI
 
 ## 🛠️ Skills
 
-Based on 41 real India job postings.
+Based on 636 real India job postings.
 
 ### Must-Have (40%+ of postings)
 
-- **Python** — 59% of postings  `████████████░░░░░░░░`
-- **LLM** — 46% of postings  `█████████░░░░░░░░░░░`
+_Not enough data_
 
 ### Good to Have (15–40% of postings)
 
-- **RAG** — 34%  `███████░░░░░░░░░░░░░`
-- **NLP** — 32%  `██████░░░░░░░░░░░░░░`
-- **TensorFlow** — 29%  `██████░░░░░░░░░░░░░░`
-- **PyTorch** — 27%  `█████░░░░░░░░░░░░░░░`
-- **AWS** — 27%  `█████░░░░░░░░░░░░░░░`
-- **Fine-tuning** — 27%  `█████░░░░░░░░░░░░░░░`
-- **OpenAI** — 24%  `█████░░░░░░░░░░░░░░░`
-- **LangChain** — 24%  `█████░░░░░░░░░░░░░░░`
-- **Azure** — 22%  `████░░░░░░░░░░░░░░░░`
-- **Deep Learning** — 22%  `████░░░░░░░░░░░░░░░░`
-- **GCP** — 22%  `████░░░░░░░░░░░░░░░░`
-- **Docker** — 20%  `████░░░░░░░░░░░░░░░░`
-- **MLOps** — 20%  `████░░░░░░░░░░░░░░░░`
-- **SQL** — 17%  `███░░░░░░░░░░░░░░░░░`
-- **Kubernetes** — 17%  `███░░░░░░░░░░░░░░░░░`
-- **A/B Testing** — 15%  `███░░░░░░░░░░░░░░░░░`
-- **CI/CD** — 15%  `███░░░░░░░░░░░░░░░░░`
-- **Hugging Face** — 15%  `███░░░░░░░░░░░░░░░░░`
+_Not enough data_
 
 ---
 
@@ -56,10 +38,11 @@ Based on 41 real India job postings.
 
 | Level | Jobs | % | Typical Salary |
 |-------|------|---|----------------|
-| Fresher | 12 | 29% | ₹4–8 LPA |
-| Junior | 11 | 27% | ₹8–16 LPA |
-| Mid | 9 | 22% | ₹16–32 LPA |
-| Senior | 5 | 12% | ₹30–55 LPA |
+| Fresher | 10 | 2% | ₹4–8 LPA |
+| Junior | 18 | 3% | ₹8–16 LPA |
+| Mid | 356 | 56% | ₹16–32 LPA |
+| Senior | 183 | 29% | ₹30–55 LPA |
+| Staff | 69 | 11% | ₹55–90 LPA |
 
 ---
 
@@ -69,27 +52,30 @@ Based on 41 real India job postings.
 
 | Company Type | Jobs | Notes |
 |-------------|------|-------|
-| Other | 41 |  |
+| Service | 10 | Structured growth, large teams, process-heavy |
+| Gcc | 30 | Best pay, US/UK work culture, 4–8 week process |
+| Unicorn | 3 | Best tech stack, ownership culture, 2–3 week hiring process |
+| Faang | 10 | Highest comp, hardest interviews, global impact |
+| Other | 583 |  |
 
 ### Top Hiring Companies
 
-- **BETA AI** — 2 open roles
-- **Niit Learning Systems** — 2 open roles
-- **EduITalent Co.** — 2 open roles
-- **GoML** — 1 open roles
-- **CLIENT OF USHEMA HR SOLUTION -TECHNICAL SALES & MARKETING ENGINEER (HVAC)** — 1 open roles
-- **Glean** — 1 open roles
-- **Itester** — 1 open roles
-- **Tek Ninjas** — 1 open roles
+- **Genpact** — 22 open roles
+- **PricewaterhouseCoopers** — 13 open roles
+- **Citigroup** — 11 open roles
+- **UPS** — 7 open roles
+- **Bmw Techworks India** — 7 open roles
+- **JPMorganChase** — 6 open roles
+- **Codvo.ai** — 6 open roles
 
 ### By City
 
 | City | Jobs | % |
 |------|------|---|
-| Bengaluru | 16 | 39% |
-| Delhi NCR | 10 | 24% |
-| Hyderabad | 8 | 20% |
-| Chennai | 2 | 5% |
+| Bengaluru | 173 | 27% |
+| Hyderabad | 80 | 13% |
+| Pune | 75 | 12% |
+| Chennai | 62 | 10% |
 
 ---
 
@@ -144,14 +130,17 @@ Junior GenAI Engineer (0–2yr)
 
 ## 📋 Data Sources
 
-This page is generated from **41 real India job postings** collected March 2026.
+This page is generated from **636 real India job postings** collected March 2026.
 
 | Source | Jobs |
 |--------|------|
-| naukri_fresher | 19 |
+| adzuna | 592 |
 | naukri | 17 |
+| devto | 11 |
+| naukri_fresher | 6 |
+| hackernews | 5 |
 | indeed_fresher | 4 |
-| adzuna | 1 |
+|  | 1 |
 
 _Data collected via web scraping from Naukri, Indeed, Glassdoor, Adzuna._
 _Skills extracted using regex + Gemini 2.0 Flash (LLM)._

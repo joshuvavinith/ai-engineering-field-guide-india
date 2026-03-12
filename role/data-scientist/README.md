@@ -10,11 +10,11 @@ Data Scientists combine statistics, domain knowledge, and ML to solve complex bu
 
 | Metric | Value |
 |--------|-------|
-| Job postings analysed | **45** (India, March 2026) |
-| Entry-level openings | **60%** of postings |
-| Median experience required | **1.5 years** |
+| Job postings analysed | **1025** (India, March 2026) |
+| Entry-level openings | **7%** of postings |
+| Median experience required | **1.0 years** |
 | Experience range seen | 0–13 years |
-| Top hiring city | **Bengaluru** (42% of roles) |
+| Top hiring city | **Bengaluru** (31% of roles) |
 | Also called | Applied Scientist, Research Scientist, Quantitative Analyst |
 | Don't confuse with | ML Engineer (deploys models) or Data Analyst (descriptive analytics) |
 
@@ -22,29 +22,15 @@ Data Scientists combine statistics, domain knowledge, and ML to solve complex bu
 
 ## 🛠️ Skills
 
-Based on 45 real India job postings.
+Based on 1025 real India job postings.
 
 ### Must-Have (40%+ of postings)
 
-- **Python** — 93% of postings  `███████████████████░`
-- **Statistics** — 60% of postings  `████████████░░░░░░░░`
-- **SQL** — 40% of postings  `████████░░░░░░░░░░░░`
+_Not enough data_
 
 ### Good to Have (15–40% of postings)
 
-- **Deep Learning** — 38%  `████████░░░░░░░░░░░░`
-- **NLP** — 38%  `████████░░░░░░░░░░░░`
-- **PyTorch** — 36%  `███████░░░░░░░░░░░░░`
-- **AWS** — 36%  `███████░░░░░░░░░░░░░`
-- **TensorFlow** — 31%  `██████░░░░░░░░░░░░░░`
-- **NumPy** — 31%  `██████░░░░░░░░░░░░░░`
-- **MLOps** — 27%  `█████░░░░░░░░░░░░░░░`
-- **Scikit-learn** — 20%  `████░░░░░░░░░░░░░░░░`
-- **Pandas** — 20%  `████░░░░░░░░░░░░░░░░`
-- **Azure** — 20%  `████░░░░░░░░░░░░░░░░`
-- **A/B Testing** — 18%  `████░░░░░░░░░░░░░░░░`
-- **Neural Networks** — 16%  `███░░░░░░░░░░░░░░░░░`
-- **Feature Engineering** — 16%  `███░░░░░░░░░░░░░░░░░`
+_Not enough data_
 
 ---
 
@@ -52,11 +38,11 @@ Based on 45 real India job postings.
 
 | Level | Jobs | % | Typical Salary |
 |-------|------|---|----------------|
-| Fresher | 14 | 31% | ₹4–8 LPA |
-| Junior | 13 | 29% | ₹8–16 LPA |
-| Mid | 6 | 13% | ₹16–32 LPA |
-| Senior | 7 | 16% | ₹30–55 LPA |
-| Staff | 2 | 4% | ₹55–90 LPA |
+| Fresher | 16 | 2% | ₹4–8 LPA |
+| Junior | 56 | 5% | ₹8–16 LPA |
+| Mid | 395 | 39% | ₹16–32 LPA |
+| Senior | 461 | 45% | ₹30–55 LPA |
+| Staff | 97 | 9% | ₹55–90 LPA |
 
 ---
 
@@ -66,30 +52,30 @@ Based on 45 real India job postings.
 
 | Company Type | Jobs | Notes |
 |-------------|------|-------|
-| Gcc | 3 | Best pay, US/UK work culture, 4–8 week process |
-| Unicorn | 2 | Best tech stack, ownership culture, 2–3 week hiring process |
-| Faang | 1 | Highest comp, hardest interviews, global impact |
-| Other | 39 |  |
+| Service | 19 | Structured growth, large teams, process-heavy |
+| Gcc | 42 | Best pay, US/UK work culture, 4–8 week process |
+| Unicorn | 18 | Best tech stack, ownership culture, 2–3 week hiring process |
+| Faang | 53 | Highest comp, hardest interviews, global impact |
+| Other | 893 |  |
 
 ### Top Hiring Companies
 
-- **Benovymed Healthcare Private Ltd** — 3 open roles
-- **Benovymed Healthcare Private Limited** — 3 open roles
-- **IBM** — 2 open roles
-- **Analytics Vidhya** — 2 open roles
-- **Genpact** — 2 open roles
-- **Pearlsoft Technology** — 1 open roles
-- **ClinicMind** — 1 open roles
-- **Apple** — 1 open roles
+- **Amazon** — 28 open roles
+- **Genpact** — 25 open roles
+- **Amgen** — 17 open roles
+- **Brillio** — 17 open roles
+- **PricewaterhouseCoopers** — 14 open roles
+- **Microsoft Corporation** — 13 open roles
+- **Worleyparsons India Private Limited** — 11 open roles
 
 ### By City
 
 | City | Jobs | % |
 |------|------|---|
-| Bengaluru | 19 | 42% |
-| Delhi NCR | 7 | 16% |
-| Hyderabad | 5 | 11% |
-| Pune | 5 | 11% |
+| Bengaluru | 321 | 31% |
+| Hyderabad | 136 | 13% |
+| Chennai | 98 | 10% |
+| Mumbai | 97 | 9% |
 
 ---
 
@@ -144,13 +130,16 @@ Junior Data Scientist (0–2yr)
 
 ## 📋 Data Sources
 
-This page is generated from **45 real India job postings** collected March 2026.
+This page is generated from **1025 real India job postings** collected March 2026.
 
 | Source | Jobs |
 |--------|------|
-| naukri_fresher | 20 |
-| naukri | 16 |
+| adzuna | 957 |
+|  | 27 |
+| naukri_fresher | 18 |
+| naukri | 13 |
 | indeed_fresher | 9 |
+| devto | 1 |
 
 _Data collected via web scraping from Naukri, Indeed, Glassdoor, Adzuna._
 _Skills extracted using regex + Gemini 2.0 Flash (LLM)._

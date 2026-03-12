@@ -10,11 +10,11 @@ MLOps Engineers build the infrastructure that makes ML models reproducible, moni
 
 | Metric | Value |
 |--------|-------|
-| Job postings analysed | **3** (India, March 2026) |
-| Entry-level openings | **0%** of postings |
-| Median experience required | **4.0 years** |
+| Job postings analysed | **131** (India, March 2026) |
+| Entry-level openings | **1%** of postings |
+| Median experience required | **5.5 years** |
 | Experience range seen | 4–7 years |
-| Top hiring city | **Bengaluru** (100% of roles) |
+| Top hiring city | **Bengaluru** (27% of roles) |
 | Also called | ML Platform Engineer, AI Infrastructure Engineer, ML DevOps Engineer |
 | Don't confuse with | Data Engineer (data pipelines) or ML Engineer (model building) |
 
@@ -22,33 +22,15 @@ MLOps Engineers build the infrastructure that makes ML models reproducible, moni
 
 ## 🛠️ Skills
 
-Based on 3 real India job postings.
+Based on 131 real India job postings.
 
 ### Must-Have (40%+ of postings)
 
-- **Databricks** — 100% of postings  `████████████████████`
-- **Azure** — 100% of postings  `████████████████████`
-- **CI/CD** — 100% of postings  `████████████████████`
-- **MLOps** — 100% of postings  `████████████████████`
-- **RAG** — 67% of postings  `█████████████░░░░░░░`
-- **MLflow** — 67% of postings  `█████████████░░░░░░░`
-- **Azure ML** — 67% of postings  `█████████████░░░░░░░`
-- **Jenkins** — 67% of postings  `█████████████░░░░░░░`
+_Not enough data_
 
 ### Good to Have (15–40% of postings)
 
-- **Agents** — 33%  `███████░░░░░░░░░░░░░`
-- **Python** — 33%  `███████░░░░░░░░░░░░░`
-- **Docker** — 33%  `███████░░░░░░░░░░░░░`
-- **Kubernetes** — 33%  `███████░░░░░░░░░░░░░`
-- **AWS** — 33%  `███████░░░░░░░░░░░░░`
-- **SQL** — 33%  `███████░░░░░░░░░░░░░`
-- **Java** — 33%  `███████░░░░░░░░░░░░░`
-- **Scala** — 33%  `███████░░░░░░░░░░░░░`
-- **C++** — 33%  `███████░░░░░░░░░░░░░`
-- **Apache Spark** — 33%  `███████░░░░░░░░░░░░░`
-- **Snowflake** — 33%  `███████░░░░░░░░░░░░░`
-- **PyTorch** — 33%  `███████░░░░░░░░░░░░░`
+_Not enough data_
 
 ---
 
@@ -56,8 +38,10 @@ Based on 3 real India job postings.
 
 | Level | Jobs | % | Typical Salary |
 |-------|------|---|----------------|
-| Mid | 2 | 67% | ₹16–32 LPA |
-| Senior | 1 | 33% | ₹30–55 LPA |
+| Junior | 1 | 1% | ₹8–16 LPA |
+| Mid | 63 | 48% | ₹16–32 LPA |
+| Senior | 55 | 42% | ₹30–55 LPA |
+| Staff | 12 | 9% | ₹55–90 LPA |
 
 ---
 
@@ -67,19 +51,29 @@ Based on 3 real India job postings.
 
 | Company Type | Jobs | Notes |
 |-------------|------|-------|
-| Other | 3 |  |
+| Service | 2 | Structured growth, large teams, process-heavy |
+| Faang | 1 | Highest comp, hardest interviews, global impact |
+| Other | 128 |  |
 
 ### Top Hiring Companies
 
-- **AXA Global Business Services** — 1 open roles
-- **Adecco Group** — 1 open roles
-- **Tavant** — 1 open roles
+- **UPS** — 10 open roles
+- **Genpact** — 3 open roles
+- **Priceline** — 2 open roles
+- **WITS Innovation Lab** — 2 open roles
+- **Codvo.ai** — 2 open roles
+- **Zetwerk** — 2 open roles
+- **Adecco India Private Limited** — 2 open roles
+- **Fidelity International** — 2 open roles
 
 ### By City
 
 | City | Jobs | % |
 |------|------|---|
-| Bengaluru | 3 | 100% |
+| Bengaluru | 36 | 27% |
+| Chennai | 20 | 15% |
+| Hyderabad | 13 | 10% |
+| Pune | 12 | 9% |
 
 ---
 
@@ -134,11 +128,13 @@ Junior MLOps Engineer (0–2yr)
 
 ## 📋 Data Sources
 
-This page is generated from **3 real India job postings** collected March 2026.
+This page is generated from **131 real India job postings** collected March 2026.
 
 | Source | Jobs |
 |--------|------|
-| naukri | 3 |
+| adzuna | 128 |
+| naukri | 2 |
+| devto | 1 |
 
 _Data collected via web scraping from Naukri, Indeed, Glassdoor, Adzuna._
 _Skills extracted using regex + Gemini 2.0 Flash (LLM)._

@@ -1,0 +1,13 @@
+# ── LLM APIs ──────────────────────────────────────────────────────────────────
+GROQ_API_KEY=your_groq_key_here
+GEMINI_API_KEY=your_gemini_key_here
+
+# ── Scraping ───────────────────────────────────────────────────────────────────
+# LinkedIn credentials (for job scraping)
+LINKEDIN_EMAIL=your_linkedin_email@gmail.com
+LINKEDIN_PASSWORD=your_linkedin_password
+
+# ── Optional ───────────────────────────────────────────────────────────────────
+# Proxies (if needed to avoid scraping blocks)
+# HTTP_PROXY=http://your_proxy:port
+# HTTPS_PROXY=http://your_proxy:port

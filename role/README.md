@@ -4,12 +4,12 @@ Data-backed role guides built from **378 real India job postings** (March 2026).
 
 | Role | Jobs | Top Skills | Entry Level | Avg Exp |
 |------|------|-----------|------------|---------|
-| [⚙️ Data Engineer](./data-engineer/README.md) | 128 | Python, SQL, Apache Spark | 35% | 2.0yr |
-| [📊 Data Analyst](./data-analyst/README.md) | 113 | SQL, Python | 63% | 2.0yr |
-| [🤖 ML Engineer](./ml-engineer/README.md) | 42 | Python, TensorFlow, PyTorch | 33% | 3.0yr |
-| [🔬 Data Scientist](./data-scientist/README.md) | 45 | Python, Statistics, SQL | 60% | 1.5yr |
-| [✨ GenAI Engineer](./genai-engineer/README.md) | 41 | Python, LLM | 56% | 2.0yr |
-| [🔧 MLOps Engineer](./mlops-engineer/README.md) | 3 | Databricks, Azure, CI/CD | 0% | 4.0yr |
+| [⚙️ Data Engineer](./data-engineer/README.md) | 1870 | — | 5% | 2.0yr |
+| [📊 Data Analyst](./data-analyst/README.md) | 1072 | — | 10% | 2.0yr |
+| [🤖 ML Engineer](./ml-engineer/README.md) | 930 | — | 4% | 3.5yr |
+| [🔬 Data Scientist](./data-scientist/README.md) | 1025 | — | 7% | 1.0yr |
+| [✨ GenAI Engineer](./genai-engineer/README.md) | 636 | — | 4% | 2.0yr |
+| [🔧 MLOps Engineer](./mlops-engineer/README.md) | 131 | — | 1% | 5.5yr |
 
 ## India vs Global
 

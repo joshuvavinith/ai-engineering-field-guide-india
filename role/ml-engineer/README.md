@@ -10,11 +10,11 @@ ML Engineers bridge the gap between research and production. They take models bu
 
 | Metric | Value |
 |--------|-------|
-| Job postings analysed | **42** (India, March 2026) |
-| Entry-level openings | **33%** of postings |
-| Median experience required | **3.0 years** |
+| Job postings analysed | **930** (India, March 2026) |
+| Entry-level openings | **4%** of postings |
+| Median experience required | **3.5 years** |
 | Experience range seen | 0–12 years |
-| Top hiring city | **Bengaluru** (48% of roles) |
+| Top hiring city | **Bengaluru** (35% of roles) |
 | Also called | Machine Learning Engineer, AI/ML Engineer, Applied ML Engineer |
 | Don't confuse with | Data Scientist (experiments/researches) or MLOps Engineer (infrastructure focus) |
 
@@ -22,32 +22,15 @@ ML Engineers bridge the gap between research and production. They take models bu
 
 ## 🛠️ Skills
 
-Based on 42 real India job postings.
+Based on 930 real India job postings.
 
 ### Must-Have (40%+ of postings)
 
-- **Python** — 86% of postings  `█████████████████░░░`
-- **TensorFlow** — 52% of postings  `██████████░░░░░░░░░░`
-- **PyTorch** — 48% of postings  `██████████░░░░░░░░░░`
+_Not enough data_
 
 ### Good to Have (15–40% of postings)
 
-- **NLP** — 38%  `████████░░░░░░░░░░░░`
-- **Statistics** — 36%  `███████░░░░░░░░░░░░░`
-- **AWS** — 33%  `███████░░░░░░░░░░░░░`
-- **SQL** — 33%  `███████░░░░░░░░░░░░░`
-- **Deep Learning** — 33%  `███████░░░░░░░░░░░░░`
-- **Azure** — 31%  `██████░░░░░░░░░░░░░░`
-- **CI/CD** — 26%  `█████░░░░░░░░░░░░░░░`
-- **Apache Spark** — 24%  `█████░░░░░░░░░░░░░░░`
-- **Model Training** — 24%  `█████░░░░░░░░░░░░░░░`
-- **MLOps** — 24%  `█████░░░░░░░░░░░░░░░`
-- **GCP** — 19%  `████░░░░░░░░░░░░░░░░`
-- **Java** — 19%  `████░░░░░░░░░░░░░░░░`
-- **Scikit-learn** — 19%  `████░░░░░░░░░░░░░░░░`
-- **Fine-tuning** — 17%  `███░░░░░░░░░░░░░░░░░`
-- **Agents** — 17%  `███░░░░░░░░░░░░░░░░░`
-- **Computer Vision** — 17%  `███░░░░░░░░░░░░░░░░░`
+_Not enough data_
 
 ---
 
@@ -55,11 +38,11 @@ Based on 42 real India job postings.
 
 | Level | Jobs | % | Typical Salary |
 |-------|------|---|----------------|
-| Fresher | 7 | 17% | ₹4–8 LPA |
-| Junior | 7 | 17% | ₹8–16 LPA |
-| Mid | 10 | 24% | ₹16–32 LPA |
-| Senior | 4 | 10% | ₹30–55 LPA |
-| Staff | 6 | 14% | ₹55–90 LPA |
+| Fresher | 12 | 1% | ₹4–8 LPA |
+| Junior | 29 | 3% | ₹8–16 LPA |
+| Mid | 440 | 47% | ₹16–32 LPA |
+| Senior | 338 | 36% | ₹30–55 LPA |
+| Staff | 111 | 12% | ₹55–90 LPA |
 
 ---
 
@@ -69,29 +52,31 @@ Based on 42 real India job postings.
 
 | Company Type | Jobs | Notes |
 |-------------|------|-------|
-| Service | 1 | Structured growth, large teams, process-heavy |
-| Gcc | 2 | Best pay, US/UK work culture, 4–8 week process |
-| Other | 39 |  |
+| Service | 15 | Structured growth, large teams, process-heavy |
+| Gcc | 25 | Best pay, US/UK work culture, 4–8 week process |
+| Unicorn | 4 | Best tech stack, ownership culture, 2–3 week hiring process |
+| Startup | 1 | Cutting-edge AI, ESOPs, fast 1–2 week hiring |
+| Faang | 8 | Highest comp, hardest interviews, global impact |
+| Other | 877 |  |
 
 ### Top Hiring Companies
 
-- **Blubridge** — 2 open roles
-- **AryaXAI** — 2 open roles
-- **360DigiTMG** — 1 open roles
-- **Intellinet Systems** — 1 open roles
-- **Dancing Numbers Pvt Ltd** — 1 open roles
-- **Cognizant** — 1 open roles
-- **Awign Enterprises** — 1 open roles
-- **Motivity Labs** — 1 open roles
+- **Teradata** — 23 open roles
+- **Genpact** — 14 open roles
+- **S&P Global** — 12 open roles
+- **UnitedHealth Group** — 12 open roles
+- **SAP** — 10 open roles
+- **Codvo.ai** — 10 open roles
+- **JPMorganChase** — 7 open roles
 
 ### By City
 
 | City | Jobs | % |
 |------|------|---|
-| Bengaluru | 20 | 48% |
-| Hyderabad | 4 | 10% |
-| Chennai | 4 | 10% |
-| Delhi NCR | 2 | 5% |
+| Bengaluru | 324 | 35% |
+| Hyderabad | 127 | 14% |
+| Pune | 94 | 10% |
+| Chennai | 83 | 9% |
 
 ---
 
@@ -146,13 +131,16 @@ Junior ML Engineer (0–2yr)
 
 ## 📋 Data Sources
 
-This page is generated from **42 real India job postings** collected March 2026.
+This page is generated from **930 real India job postings** collected March 2026.
 
 | Source | Jobs |
 |--------|------|
-| indeed_fresher | 16 |
-| naukri | 16 |
-| naukri_fresher | 9 |
+| adzuna | 883 |
+|  | 17 |
+| naukri | 13 |
+| indeed_fresher | 9 |
+| naukri_fresher | 5 |
+| hackernews | 2 |
 | glassdoor | 1 |
 
 _Data collected via web scraping from Naukri, Indeed, Glassdoor, Adzuna._

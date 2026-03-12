@@ -1,107 +1,146 @@
 """
 fix_role_family.py
-Re-classifies jobs stuck in 'other' role_family using improved title + description matching.
-Run AFTER process_jobs.py, BEFORE generate_report.py.
+Re-classifies 'other' roles and filters out non-relevant jobs.
 
-Usage:
+Run after process_jobs.py:
     python job-market/src/analyze/fix_role_family.py
 """
 
-import json, re
 from pathlib import Path
+import json
 import pandas as pd
+import re
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 REPO_ROOT  = SCRIPT_DIR.parent.parent.parent
 PROCESSED  = REPO_ROOT / "data" / "processed"
 
-# ── Role family rules — ORDER MATTERS (first match wins) ─────────────────────
-# Each rule: (role_family, [regex patterns])
-ROLE_RULES = [
-    ("mlops-engineer", [
-        r"\bmlops\b", r"\bml ops\b", r"\bml platform\b",
-        r"\bmodel deploy", r"\bmodel serving", r"\bkubeflow\b",
-        r"\bfeature store\b.*engineer", r"\bplatform engineer.*ml\b",
-    ]),
-    ("genai-engineer", [
-        r"\bgenai\b", r"\bgenerative ai\b", r"\bgen ai\b",
-        r"\bllm engineer", r"\bai engineer\b", r"\blarge language model",
-        r"\bprompt engineer", r"\brag engineer", r"\bagent.*engineer",
-        r"\bai.*engineer\b", r"\bengineering.*llm\b",
-        r"\bai research engineer\b",
-    ]),
-    ("ml-engineer", [
-        r"\bml engineer\b", r"\bmachine learning engineer\b",
-        r"\bapplied.*scientist\b", r"\bresearch engineer\b",
-        r"\bdeep learning engineer\b", r"\bcv engineer\b",
-        r"\bnlp engineer\b", r"\bcomputer vision engineer\b",
-        r"\bai.*ml.*engineer\b", r"\bml.*software engineer\b",
-    ]),
-    ("data-scientist", [
-        r"\bdata scientist\b", r"\bdata science\b",
-        r"\bquantitative analyst\b", r"\bquant.*analyst\b",
-        r"\bstatistician\b", r"\bresearch scientist\b",
-        r"\bpredictive.*model", r"\banalytics scientist\b",
-    ]),
-    ("data-engineer", [
-        r"\bdata engineer\b", r"\bdata engineering\b",
-        r"\betl.*developer\b", r"\belt.*developer\b",
-        r"\bpipeline engineer\b", r"\bdataops\b",
-        r"\bbig data.*engineer\b", r"\bdata.*platform.*engineer\b",
-        r"\bspark.*engineer\b", r"\bkafka.*engineer\b",
-        r"\bairflow.*engineer\b", r"\bdbt.*engineer\b",
-        r"\banalytics engineer\b",
-    ]),
-    ("data-analyst", [
-        r"\bdata analyst\b", r"\bbusiness analyst\b",
-        r"\bbi analyst\b", r"\bbusiness intelligence\b",
-        r"\breporting analyst\b", r"\banalytics analyst\b",
-        r"\bsql analyst\b", r"\binsights analyst\b",
-        r"\bproduct analyst\b", r"\bmarketing analyst\b",
-        r"\bfinancial analyst\b.*data\b", r"\boperations analyst\b",
-        r"\bdata.*reporting\b", r"\bpower bi.*analyst\b",
-        r"\btableau.*analyst\b", r"\blooker.*analyst\b",
-    ]),
+# ── Roles to KEEP (AI/Data relevant) ─────────────────────────────────────────
+RELEVANT_PATTERNS = re.compile(
+    r"data\s*engineer|data\s*scientist|data\s*analyst|data\s*architect|"
+    r"machine\s*learning|ml\s*engineer|mlops|ai\s*engineer|ai\s*developer|"
+    r"ai\s*architect|artificial\s*intelligence|deep\s*learning|"
+    r"genai|gen\s*ai|generative\s*ai|llm|large\s*language|"
+    r"nlp|natural\s*language|computer\s*vision|"
+    r"analytics\s*engineer|business\s*intel|bi\s*engineer|bi\s*developer|"
+    r"data\s*platform|data\s*infra|data\s*ops|dataops|"
+    r"research\s*scientist|applied\s*scientist|research\s*engineer|"
+    r"quantitative|quant\s*analyst|risk\s*analyst|"
+    r"python\s*developer|spark\s*engineer|kafka\s*engineer|"
+    r"database\s*engineer|etl|dbt\s*engineer|"
+    r"senior\s*analyst|lead\s*analyst|principal\s*analyst|"
+    r"statistician|econometrician",
+    re.I
+)
+
+# ── Roles to EXCLUDE (not AI/data relevant) ───────────────────────────────────
+EXCLUDE_PATTERNS = re.compile(
+    r"software\s*engineer|software\s*developer|fullstack|full\s*stack|"
+    r"frontend|front\s*end|backend|back\s*end|mobile\s*developer|"
+    r"ios\s*developer|android\s*developer|devops\s*engineer|"
+    r"site\s*reliability|cloud\s*engineer|network\s*engineer|"
+    r"security\s*engineer|cybersecurity|product\s*manager|"
+    r"project\s*manager|program\s*manager|engineering\s*manager|"
+    r"technical\s*lead|tech\s*lead|delivery\s*manager|"
+    r"scrum\s*master|agile\s*coach|"
+    r"process\s*manager|associate\s*process|subject\s*matter\s*expert|"
+    r"java\s*developer|\.net\s*developer|php\s*developer|"
+    r"react\s*developer|angular\s*developer|node\s*developer|"
+    r"qa\s*engineer|test\s*engineer|automation\s*engineer|"
+    r"technical\s*writer|"
+    r"sales\s*engineer|pre\s*sales|customer\s*success|"
+    r"recruiter|hr\s*manager",
+    re.I
+)
+
+# ── Title → role_family mapping ───────────────────────────────────────────────
+TITLE_PATTERNS = [
+    # GenAI / LLM
+    (r"gen[\s\-]?ai|generative\s*ai|llm|large\s*language\s*model|"
+     r"ai\s*engineer|ai\s*developer|artificial\s*intelligence\s*engineer|"
+     r"conversational\s*ai|prompt\s*engineer|foundation\s*model",      "genai-engineer"),
+
+    # MLOps
+    (r"mlops|ml\s*ops|ml\s*platform|ml\s*infra|model\s*ops|"
+     r"ai\s*platform\s*engineer|feature\s*store",                       "mlops-engineer"),
+
+    # ML Engineer
+    (r"machine\s*learning\s*engineer|ml\s*engineer|deep\s*learning\s*engineer|"
+     r"ai\s*architect|research\s*engineer|applied\s*scientist|"
+     r"research\s*scientist|computer\s*vision\s*engineer|nlp\s*engineer",  "ml-engineer"),
+
+    # Data Scientist
+    (r"data\s*scientist|quantitative\s*analyst|quant\s*researcher|"
+     r"statistician|econometrician|risk\s*scientist|decision\s*scientist", "data-scientist"),
+
+    # Data Engineer
+    (r"data\s*engineer|data\s*architect|data\s*platform\s*engineer|"
+     r"data\s*infra|dataops|data\s*ops|etl\s*developer|etl\s*engineer|"
+     r"dbt\s*engineer|analytics\s*engineer|spark\s*engineer|"
+     r"kafka\s*engineer|pipeline\s*engineer|database\s*engineer",          "data-engineer"),
+
+    # Data Analyst
+    (r"data\s*analyst|business\s*intelligence\s*engineer|bi\s*engineer|"
+     r"bi\s*developer|business\s*intel|senior\s*analyst|lead\s*analyst|"
+     r"principal\s*analyst|analytics\s*analyst|reporting\s*analyst|"
+     r"insights\s*analyst|product\s*analyst|marketing\s*analyst|"
+     r"operations\s*analyst|(?<!\w)analyst(?!\w)",                         "data-analyst"),
 ]
 
-# Secondary: skills-based fallback for jobs with good descriptions
-SKILLS_TO_ROLE = {
-    "genai-engineer":  ["rag", "langchain", "llm", "large language model",
-                        "generative ai", "genai", "prompt engineering",
-                        "vector database", "embeddings", "langgraph", "agents"],
-    "ml-engineer":     ["pytorch", "tensorflow", "deep learning", "neural network",
-                        "computer vision", "object detection", "nlp", "bert", "transformers"],
-    "data-engineer":   ["apache spark", "apache kafka", "apache airflow", "dbt",
-                        "databricks", "snowflake", "data pipeline", "etl", "elt",
-                        "data warehouse", "data lake", "flink", "hive"],
-    "data-scientist":  ["scikit-learn", "sklearn", "xgboost", "lightgbm",
-                        "feature engineering", "model training", "a/b testing",
-                        "statistics", "hypothesis testing", "regression", "classification"],
-    "data-analyst":    ["power bi", "tableau", "looker", "excel", "sql",
-                        "reporting", "dashboard", "business intelligence"],
-    "mlops-engineer":  ["mlflow", "kubeflow", "mlops", "model monitoring",
-                        "model deployment", "kubernetes", "ci/cd", "terraform"],
-}
+COMPILED_PATTERNS = [(re.compile(p, re.I), role) for p, role in TITLE_PATTERNS]
+
 
 def classify_by_title(title: str) -> str | None:
-    t = title.lower().strip()
-    for role, patterns in ROLE_RULES:
-        for pat in patterns:
-            if re.search(pat, t):
-                return role
+    for pattern, role in COMPILED_PATTERNS:
+        if pattern.search(title):
+            return role
     return None
 
-def classify_by_skills(skills_extracted: str, description: str) -> str | None:
-    text = (skills_extracted + " " + description).lower()
-    # Count matches per role
-    scores = {}
-    for role, keywords in SKILLS_TO_ROLE.items():
-        score = sum(1 for kw in keywords if kw in text)
-        if score > 0:
-            scores[role] = score
-    if not scores:
+
+def classify_by_skills(skills_json: str) -> str | None:
+    try:
+        skills = [s.lower() for s in json.loads(skills_json)]
+    except Exception:
         return None
-    return max(scores, key=scores.get)
+
+    scores = {
+        "data-engineer":    0,
+        "data-analyst":     0,
+        "ml-engineer":      0,
+        "data-scientist":   0,
+        "genai-engineer":   0,
+        "mlops-engineer":   0,
+    }
+
+    skill_map = {
+        "data-engineer":  ["spark", "kafka", "airflow", "hadoop", "hive", "etl",
+                           "data pipeline", "databricks", "dbt", "snowflake",
+                           "data warehouse", "redshift", "bigquery"],
+        "data-analyst":   ["tableau", "power bi", "excel", "looker", "metabase",
+                           "reporting", "dashboard"],
+        "ml-engineer":    ["pytorch", "tensorflow", "keras", "scikit-learn",
+                           "model deployment", "deep learning", "neural network",
+                           "computer vision", "nlp", "transformers"],
+        "data-scientist": ["statistics", "hypothesis testing", "r language",
+                           "machine learning", "feature engineering", "xgboost",
+                           "random forest", "regression", "clustering"],
+        "genai-engineer": ["langchain", "llm", "rag", "openai", "hugging face",
+                           "vector database", "prompt engineering", "fine-tuning",
+                           "embeddings"],
+        "mlops-engineer": ["mlflow", "kubeflow", "seldon", "bentoml", "ray",
+                           "model monitoring", "feature store", "model registry",
+                           "kubernetes", "docker"],
+    }
+
+    for role, keywords in skill_map.items():
+        for kw in keywords:
+            if any(kw in s for s in skills):
+                scores[role] += 1
+
+    best_role  = max(scores, key=scores.get)
+    best_score = scores[best_role]
+    return best_role if best_score >= 2 else None
+
 
 def main():
     for fname in ["jobs_with_skills.parquet", "jobs.parquet"]:
@@ -109,57 +148,67 @@ def main():
         if p.exists():
             break
     else:
-        print("[ERROR] No parquet found.")
+        print("[ERROR] No parquet found")
         return
 
     df = pd.read_parquet(p)
-    print(f"[FixRole] {len(df)} total jobs")
+    total_before = len(df)
+    print(f"[FixRole] {total_before} total jobs loaded")
 
-    before_other = (df["role_family"] == "other").sum()
-    print(f"[FixRole] 'other' before: {before_other}")
+    other_mask = df["role_family"] == "other"
+    print(f"[FixRole] 'other' before: {other_mask.sum()}")
 
-    fixed_title  = 0
-    fixed_skills = 0
+    # Step 1: Remove non-relevant 'other' jobs
+    def is_relevant(title: str) -> bool:
+        if not title or not title.strip():
+            return False
+        if EXCLUDE_PATTERNS.search(title):
+            return False
+        if RELEVANT_PATTERNS.search(title):
+            return True
+        return False
 
-    for idx, row in df.iterrows():
-        if row.get("role_family", "other") != "other":
-            continue
+    irrelevant_mask = other_mask & ~df["title"].apply(is_relevant)
+    df = df[~irrelevant_mask].copy()
+    removed = irrelevant_mask.sum()
+    print(f"[FixRole] Removed {removed} non-relevant 'other' jobs")
 
-        title = str(row.get("title", "") or "")
-        desc  = str(row.get("description_clean", "") or "")
-        skills = str(row.get("skills_extracted", "") or "")
-
-        # 1. Try title classification
-        role = classify_by_title(title)
+    # Step 2: Reclassify remaining 'other' by title
+    still_other = df["role_family"] == "other"
+    fixed_title = 0
+    for idx, row in df[still_other].iterrows():
+        role = classify_by_title(str(row.get("title", "") or ""))
         if role:
             df.at[idx, "role_family"] = role
             fixed_title += 1
-            continue
+    print(f"[FixRole] Fixed via title:  {fixed_title}")
 
-        # 2. Try skills + description fallback
-        role = classify_by_skills(skills, desc)
+    # Step 3: Reclassify remaining 'other' by skills
+    still_other = df["role_family"] == "other"
+    fixed_skills = 0
+    for idx, row in df[still_other].iterrows():
+        skills_json = str(row.get("skills_extracted", "[]") or "[]")
+        role = classify_by_skills(skills_json)
         if role:
             df.at[idx, "role_family"] = role
             fixed_skills += 1
-
-    after_other = (df["role_family"] == "other").sum()
-
-    print(f"[FixRole] Fixed via title:  {fixed_title}")
     print(f"[FixRole] Fixed via skills: {fixed_skills}")
-    print(f"[FixRole] 'other' after:    {after_other} (was {before_other})")
 
-    # Save
+    other_after = (df["role_family"] == "other").sum()
+    print(f"[FixRole] 'other' after:    {other_after}")
+    print(f"[FixRole] Total jobs after filtering: {len(df)} (removed {total_before - len(df)})")
+
     df.to_parquet(p, index=False)
     df.to_csv(p.with_suffix(".csv"), index=False)
     print(f"[FixRole] Saved → {p.name}")
 
-    # Distribution after
     real = df[~df["is_duplicate"] & (df["source"] != "sample")]
-    print(f"\n── Role family distribution (real jobs) ─────────────")
-    for role, cnt in real["role_family"].value_counts().items():
-        print(f"  {role:<20} {cnt:>4} ({cnt/len(real)*100:.0f}%)")
+    print("\n── Role family distribution (real jobs) ─────────────")
+    role_counts = real["role_family"].value_counts()
+    for role, count in role_counts.items():
+        pct = round(count / len(real) * 100)
+        print(f"  {role:<25} {count:>5} ({pct}%)")
 
-    print(f"\nNext: python job-market\\src\\analyze\\generate_report.py")
 
 if __name__ == "__main__":
     main()

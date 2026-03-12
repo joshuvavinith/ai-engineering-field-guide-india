@@ -10,11 +10,11 @@ Data Engineers build and maintain the pipelines that move, transform, and store 
 
 | Metric | Value |
 |--------|-------|
-| Job postings analysed | **128** (India, March 2026) |
-| Entry-level openings | **35%** of postings |
+| Job postings analysed | **1870** (India, March 2026) |
+| Entry-level openings | **5%** of postings |
 | Median experience required | **2.0 years** |
 | Experience range seen | 0–12 years |
-| Top hiring city | **Bengaluru** (41% of roles) |
+| Top hiring city | **Bengaluru** (32% of roles) |
 | Also called | Data Pipeline Engineer, Analytics Engineer, ETL Developer |
 | Don't confuse with | Data Scientist (builds models) or Data Analyst (builds reports) |
 
@@ -22,28 +22,15 @@ Data Engineers build and maintain the pipelines that move, transform, and store 
 
 ## 🛠️ Skills
 
-Based on 128 real India job postings.
+Based on 1870 real India job postings.
 
 ### Must-Have (40%+ of postings)
 
-- **Python** — 60% of postings  `████████████░░░░░░░░`
-- **SQL** — 57% of postings  `███████████░░░░░░░░░`
-- **Apache Spark** — 50% of postings  `██████████░░░░░░░░░░`
-- **AWS** — 47% of postings  `█████████░░░░░░░░░░░`
-- **Data Pipeline** — 43% of postings  `█████████░░░░░░░░░░░`
-- **Azure** — 42% of postings  `████████░░░░░░░░░░░░`
+_Not enough data_
 
 ### Good to Have (15–40% of postings)
 
-- **Snowflake** — 26%  `█████░░░░░░░░░░░░░░░`
-- **Databricks** — 26%  `█████░░░░░░░░░░░░░░░`
-- **Apache Airflow** — 24%  `█████░░░░░░░░░░░░░░░`
-- **GCP** — 23%  `█████░░░░░░░░░░░░░░░`
-- **Scala** — 20%  `████░░░░░░░░░░░░░░░░`
-- **CI/CD** — 18%  `████░░░░░░░░░░░░░░░░`
-- **Data Lake** — 15%  `███░░░░░░░░░░░░░░░░░`
-- **Hive** — 15%  `███░░░░░░░░░░░░░░░░░`
-- **Redshift** — 15%  `███░░░░░░░░░░░░░░░░░`
+_Not enough data_
 
 ---
 
@@ -51,11 +38,11 @@ Based on 128 real India job postings.
 
 | Level | Jobs | % | Typical Salary |
 |-------|------|---|----------------|
-| Fresher | 10 | 8% | ₹4–8 LPA |
-| Junior | 35 | 27% | ₹8–16 LPA |
-| Mid | 20 | 16% | ₹16–32 LPA |
-| Senior | 12 | 9% | ₹30–55 LPA |
-| Staff | 5 | 4% | ₹55–90 LPA |
+| Fresher | 10 | 1% | ₹4–8 LPA |
+| Junior | 88 | 5% | ₹8–16 LPA |
+| Mid | 715 | 38% | ₹16–32 LPA |
+| Senior | 881 | 47% | ₹30–55 LPA |
+| Staff | 176 | 9% | ₹55–90 LPA |
 
 ---
 
@@ -65,30 +52,30 @@ Based on 128 real India job postings.
 
 | Company Type | Jobs | Notes |
 |-------------|------|-------|
-| Service | 7 | Structured growth, large teams, process-heavy |
-| Gcc | 8 | Best pay, US/UK work culture, 4–8 week process |
-| Faang | 1 | Highest comp, hardest interviews, global impact |
-| Other | 112 |  |
+| Service | 16 | Structured growth, large teams, process-heavy |
+| Gcc | 54 | Best pay, US/UK work culture, 4–8 week process |
+| Unicorn | 6 | Best tech stack, ownership culture, 2–3 week hiring process |
+| Faang | 52 | Highest comp, hardest interviews, global impact |
+| Other | 1742 |  |
 
 ### Top Hiring Companies
 
-- **Capgemini** — 4 open roles
-- **EXL** — 3 open roles
-- **Tata Consultancy Services** — 3 open roles
-- **L&T Technology Services** — 2 open roles
-- **Insight Global** — 2 open roles
-- **Barclays** — 2 open roles
-- **Walmart** — 2 open roles
-- **Indium Software** — 2 open roles
+- **Amazon** — 41 open roles
+- **UnitedHealth Group** — 26 open roles
+- **IBM** — 26 open roles
+- **Genpact** — 24 open roles
+- **Amgen** — 24 open roles
+- **EXL** — 22 open roles
+- **Siro Clinpharm** — 22 open roles
 
 ### By City
 
 | City | Jobs | % |
 |------|------|---|
-| Bengaluru | 53 | 41% |
-| Hyderabad | 20 | 16% |
-| Remote | 8 | 6% |
-| Delhi NCR | 7 | 5% |
+| Bengaluru | 595 | 32% |
+| Hyderabad | 338 | 18% |
+| Chennai | 205 | 11% |
+| Pune | 191 | 10% |
 
 ---
 
@@ -144,15 +131,17 @@ Fresher/Trainee (0–1yr)
 
 ## 📋 Data Sources
 
-This page is generated from **128 real India job postings** collected March 2026.
+This page is generated from **1870 real India job postings** collected March 2026.
 
 | Source | Jobs |
 |--------|------|
-| adzuna | 44 |
-| naukri_fresher | 40 |
-| indeed_fresher | 20 |
+| adzuna | 1774 |
+| naukri_fresher | 33 |
+|  | 25 |
 | naukri | 14 |
-| indeed | 10 |
+| indeed_fresher | 13 |
+| indeed | 9 |
+| devto | 2 |
 
 _Data collected via web scraping from Naukri, Indeed, Glassdoor, Adzuna._
 _Skills extracted using regex + Gemini 2.0 Flash (LLM)._

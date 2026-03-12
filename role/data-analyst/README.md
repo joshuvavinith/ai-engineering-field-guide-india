@@ -10,11 +10,11 @@ Data Analysts answer business questions with data. They write SQL, build dashboa
 
 | Metric | Value |
 |--------|-------|
-| Job postings analysed | **113** (India, March 2026) |
-| Entry-level openings | **63%** of postings |
+| Job postings analysed | **1072** (India, March 2026) |
+| Entry-level openings | **10%** of postings |
 | Median experience required | **2.0 years** |
 | Experience range seen | 0–12 years |
-| Top hiring city | **Bengaluru** (32% of roles) |
+| Top hiring city | **Bengaluru** (26% of roles) |
 | Also called | Business Analyst, BI Analyst, Product Analyst |
 | Don't confuse with | Data Scientist (builds predictive models) or Data Engineer (builds pipelines) |
 
@@ -22,19 +22,15 @@ Data Analysts answer business questions with data. They write SQL, build dashboa
 
 ## 🛠️ Skills
 
-Based on 113 real India job postings.
+Based on 1072 real India job postings.
 
 ### Must-Have (40%+ of postings)
 
-- **SQL** — 64% of postings  `█████████████░░░░░░░`
-- **Python** — 41% of postings  `████████░░░░░░░░░░░░`
+_Not enough data_
 
 ### Good to Have (15–40% of postings)
 
-- **Power BI** — 34%  `███████░░░░░░░░░░░░░`
-- **Excel** — 33%  `███████░░░░░░░░░░░░░`
-- **Statistics** — 27%  `█████░░░░░░░░░░░░░░░`
-- **Tableau** — 25%  `█████░░░░░░░░░░░░░░░`
+_Not enough data_
 
 ---
 
@@ -42,11 +38,11 @@ Based on 113 real India job postings.
 
 | Level | Jobs | % | Typical Salary |
 |-------|------|---|----------------|
-| Fresher | 44 | 39% | ₹4–8 LPA |
-| Junior | 27 | 24% | ₹8–16 LPA |
-| Mid | 25 | 22% | ₹16–32 LPA |
-| Senior | 8 | 7% | ₹30–55 LPA |
-| Staff | 4 | 4% | ₹55–90 LPA |
+| Fresher | 47 | 4% | ₹4–8 LPA |
+| Junior | 65 | 6% | ₹8–16 LPA |
+| Mid | 571 | 53% | ₹16–32 LPA |
+| Senior | 361 | 34% | ₹30–55 LPA |
+| Staff | 28 | 3% | ₹55–90 LPA |
 
 ---
 
@@ -56,32 +52,30 @@ Based on 113 real India job postings.
 
 | Company Type | Jobs | Notes |
 |-------------|------|-------|
-| Service | 4 | Structured growth, large teams, process-heavy |
-| Gcc | 6 | Best pay, US/UK work culture, 4–8 week process |
-| Unicorn | 6 | Best tech stack, ownership culture, 2–3 week hiring process |
-| Faang | 2 | Highest comp, hardest interviews, global impact |
-| Other | 95 |  |
+| Service | 13 | Structured growth, large teams, process-heavy |
+| Gcc | 33 | Best pay, US/UK work culture, 4–8 week process |
+| Unicorn | 12 | Best tech stack, ownership culture, 2–3 week hiring process |
+| Faang | 129 | Highest comp, hardest interviews, global impact |
+| Other | 885 |  |
 
 ### Top Hiring Companies
 
-- **Virtusa** — 4 open roles
-- **easpire technolabs pvt ltd** — 3 open roles
-- **Godigi Infotech** — 2 open roles
-- **Legistify** — 2 open roles
-- **Infosys** — 2 open roles
-- **CGI** — 2 open roles
-- **Paytm** — 2 open roles
-- **Barclays** — 2 open roles
+- **Amazon** — 122 open roles
+- **Citigroup** — 30 open roles
+- **Genpact** — 26 open roles
+- **ADCI - Karnataka** — 18 open roles
+- **Amgen** — 11 open roles
+- **Capgemini** — 10 open roles
+- **The Cigna Group** — 8 open roles
 
 ### By City
 
 | City | Jobs | % |
 |------|------|---|
-| Bengaluru | 36 | 32% |
-| Delhi NCR | 14 | 12% |
-| Mumbai | 13 | 12% |
-| Hyderabad | 13 | 12% |
-| Pune | 10 | 9% |
+| Bengaluru | 278 | 26% |
+| Hyderabad | 193 | 18% |
+| Mumbai | 135 | 13% |
+| Pune | 127 | 12% |
 
 ---
 
@@ -136,13 +130,15 @@ Data Analyst Trainee (0–1yr)
 
 ## 📋 Data Sources
 
-This page is generated from **113 real India job postings** collected March 2026.
+This page is generated from **1072 real India job postings** collected March 2026.
 
 | Source | Jobs |
 |--------|------|
-| naukri_fresher | 77 |
-| indeed_fresher | 20 |
-| naukri | 16 |
+| adzuna | 980 |
+| naukri_fresher | 46 |
+|  | 16 |
+| indeed_fresher | 15 |
+| naukri | 15 |
 
 _Data collected via web scraping from Naukri, Indeed, Glassdoor, Adzuna._
 _Skills extracted using regex + Gemini 2.0 Flash (LLM)._
