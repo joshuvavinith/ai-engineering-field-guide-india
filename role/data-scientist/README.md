@@ -11,7 +11,7 @@ Data Scientists combine statistics, domain knowledge, and ML to solve complex bu
 | Metric | Value |
 |--------|-------|
 | Job postings analysed | **1025** (India, March 2026) |
-| Entry-level openings | **7%** of postings |
+| Entry-level openings | **11%** of postings |
 | Median experience required | **1.0 years** |
 | Experience range seen | 0–13 years |
 | Top hiring city | **Bengaluru** (31% of roles) |
@@ -26,7 +26,26 @@ Based on 1025 real India job postings.
 
 ### Must-Have (40%+ of postings)
 
-_Not enough data_
+- **Python** — 94% of postings  `███████████████████░`
+- **feature engineering** — 86% of postings  `█████████████████░░░`
+- **Databricks** — 86% of postings  `█████████████████░░░`
+- **Snowflake** — 86% of postings  `█████████████████░░░`
+- **A/B testing** — 85% of postings  `█████████████████░░░`
+- **Redshift** — 85% of postings  `█████████████████░░░`
+- **TensorFlow** — 85% of postings  `█████████████████░░░`
+- **PyTorch** — 84% of postings  `█████████████████░░░`
+- **SQL** — 83% of postings  `█████████████████░░░`
+- **Kafka** — 82% of postings  `████████████████░░░░`
+- **fine-tuning** — 82% of postings  `████████████████░░░░`
+- **BigQuery** — 81% of postings  `████████████████░░░░`
+- **Spark** — 81% of postings  `████████████████░░░░`
+- **AWS** — 79% of postings  `████████████████░░░░`
+- **Airflow** — 78% of postings  `████████████████░░░░`
+- **Azure** — 76% of postings  `███████████████░░░░░`
+- **Hive** — 76% of postings  `███████████████░░░░░`
+- **Java** — 75% of postings  `███████████████░░░░░`
+- **RAG** — 74% of postings  `███████████████░░░░░`
+- **LangChain** — 70% of postings  `██████████████░░░░░░`
 
 ### Good to Have (15–40% of postings)
 
@@ -38,10 +57,10 @@ _Not enough data_
 
 | Level | Jobs | % | Typical Salary |
 |-------|------|---|----------------|
-| Fresher | 16 | 2% | ₹4–8 LPA |
-| Junior | 56 | 5% | ₹8–16 LPA |
-| Mid | 395 | 39% | ₹16–32 LPA |
-| Senior | 461 | 45% | ₹30–55 LPA |
+| Fresher | 17 | 2% | ₹4–8 LPA |
+| Junior | 98 | 10% | ₹8–16 LPA |
+| Mid | 173 | 17% | ₹16–32 LPA |
+| Senior | 530 | 52% | ₹30–55 LPA |
 | Staff | 97 | 9% | ₹55–90 LPA |
 
 ---

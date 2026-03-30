@@ -11,7 +11,7 @@ Data Analysts answer business questions with data. They write SQL, build dashboa
 | Metric | Value |
 |--------|-------|
 | Job postings analysed | **1072** (India, March 2026) |
-| Entry-level openings | **10%** of postings |
+| Entry-level openings | **29%** of postings |
 | Median experience required | **2.0 years** |
 | Experience range seen | 0–12 years |
 | Top hiring city | **Bengaluru** (26% of roles) |
@@ -26,7 +26,26 @@ Based on 1072 real India job postings.
 
 ### Must-Have (40%+ of postings)
 
-_Not enough data_
+- **SQL** — 93% of postings  `███████████████████░`
+- **Python** — 89% of postings  `██████████████████░░`
+- **Snowflake** — 78% of postings  `████████████████░░░░`
+- **A/B testing** — 77% of postings  `███████████████░░░░░`
+- **feature engineering** — 77% of postings  `███████████████░░░░░`
+- **Redshift** — 71% of postings  `██████████████░░░░░░`
+- **AWS** — 66% of postings  `█████████████░░░░░░░`
+- **Databricks** — 64% of postings  `█████████████░░░░░░░`
+- **Java** — 64% of postings  `█████████████░░░░░░░`
+- **fine-tuning** — 58% of postings  `████████████░░░░░░░░`
+- **Airflow** — 55% of postings  `███████████░░░░░░░░░`
+- **BigQuery** — 54% of postings  `███████████░░░░░░░░░`
+- **TensorFlow** — 54% of postings  `███████████░░░░░░░░░`
+- **Spark** — 54% of postings  `███████████░░░░░░░░░`
+- **PyTorch** — 54% of postings  `███████████░░░░░░░░░`
+- **Kafka** — 52% of postings  `██████████░░░░░░░░░░`
+- **dbt** — 52% of postings  `██████████░░░░░░░░░░`
+- **RAG** — 49% of postings  `██████████░░░░░░░░░░`
+- **Azure** — 48% of postings  `██████████░░░░░░░░░░`
+- **Hive** — 47% of postings  `█████████░░░░░░░░░░░`
 
 ### Good to Have (15–40% of postings)
 
@@ -38,11 +57,11 @@ _Not enough data_
 
 | Level | Jobs | % | Typical Salary |
 |-------|------|---|----------------|
-| Fresher | 47 | 4% | ₹4–8 LPA |
-| Junior | 65 | 6% | ₹8–16 LPA |
-| Mid | 571 | 53% | ₹16–32 LPA |
-| Senior | 361 | 34% | ₹30–55 LPA |
-| Staff | 28 | 3% | ₹55–90 LPA |
+| Fresher | 50 | 5% | ₹4–8 LPA |
+| Junior | 264 | 25% | ₹8–16 LPA |
+| Mid | 204 | 19% | ₹16–32 LPA |
+| Senior | 390 | 36% | ₹30–55 LPA |
+| Staff | 29 | 3% | ₹55–90 LPA |
 
 ---
 

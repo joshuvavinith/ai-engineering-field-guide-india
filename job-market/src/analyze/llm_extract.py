@@ -56,7 +56,7 @@ LLM_DIR    = REPO_ROOT / "data" / "processed" / "llm_extracts"
 LLM_DIR.mkdir(parents=True, exist_ok=True)
 
 # ── Rate limiting — Groq free tier: 30 RPM, 14,400 RPD ───────────────────────
-MODEL_NAME    = "llama-3.3-70b-versatile"
+MODEL_NAME    = "llama-3.1-8b-instant"
 REQUEST_DELAY = 4.0   # 60s / 30 RPM = 2s minimum, 4s safe headroom
 
 

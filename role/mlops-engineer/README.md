@@ -11,7 +11,7 @@ MLOps Engineers build the infrastructure that makes ML models reproducible, moni
 | Metric | Value |
 |--------|-------|
 | Job postings analysed | **131** (India, March 2026) |
-| Entry-level openings | **1%** of postings |
+| Entry-level openings | **2%** of postings |
 | Median experience required | **5.5 years** |
 | Experience range seen | 4–7 years |
 | Top hiring city | **Bengaluru** (27% of roles) |
@@ -26,7 +26,26 @@ Based on 131 real India job postings.
 
 ### Must-Have (40%+ of postings)
 
-_Not enough data_
+- **Python** — 98% of postings  `████████████████████`
+- **MLOps** — 96% of postings  `███████████████████░`
+- **Snowflake** — 93% of postings  `███████████████████░`
+- **Kafka** — 92% of postings  `██████████████████░░`
+- **Databricks** — 92% of postings  `██████████████████░░`
+- **Redshift** — 92% of postings  `██████████████████░░`
+- **fine-tuning** — 92% of postings  `██████████████████░░`
+- **BigQuery** — 92% of postings  `██████████████████░░`
+- **feature engineering** — 92% of postings  `██████████████████░░`
+- **A/B testing** — 91% of postings  `██████████████████░░`
+- **PyTorch** — 89% of postings  `██████████████████░░`
+- **TensorFlow** — 87% of postings  `█████████████████░░░`
+- **Airflow** — 86% of postings  `█████████████████░░░`
+- **Spark** — 85% of postings  `█████████████████░░░`
+- **Hive** — 85% of postings  `█████████████████░░░`
+- **SQL** — 85% of postings  `█████████████████░░░`
+- **Java** — 81% of postings  `████████████████░░░░`
+- **RAG** — 80% of postings  `████████████████░░░░`
+- **LangChain** — 78% of postings  `████████████████░░░░`
+- **AWS** — 77% of postings  `███████████████░░░░░`
 
 ### Good to Have (15–40% of postings)
 
@@ -38,10 +57,10 @@ _Not enough data_
 
 | Level | Jobs | % | Typical Salary |
 |-------|------|---|----------------|
-| Junior | 1 | 1% | ₹8–16 LPA |
-| Mid | 63 | 48% | ₹16–32 LPA |
-| Senior | 55 | 42% | ₹30–55 LPA |
-| Staff | 12 | 9% | ₹55–90 LPA |
+| Junior | 2 | 2% | ₹8–16 LPA |
+| Mid | 43 | 33% | ₹16–32 LPA |
+| Senior | 61 | 47% | ₹30–55 LPA |
+| Staff | 13 | 10% | ₹55–90 LPA |
 
 ---
 

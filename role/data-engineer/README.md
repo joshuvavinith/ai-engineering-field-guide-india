@@ -11,7 +11,7 @@ Data Engineers build and maintain the pipelines that move, transform, and store 
 | Metric | Value |
 |--------|-------|
 | Job postings analysed | **1870** (India, March 2026) |
-| Entry-level openings | **5%** of postings |
+| Entry-level openings | **9%** of postings |
 | Median experience required | **2.0 years** |
 | Experience range seen | 0–12 years |
 | Top hiring city | **Bengaluru** (32% of roles) |
@@ -26,7 +26,26 @@ Based on 1870 real India job postings.
 
 ### Must-Have (40%+ of postings)
 
-_Not enough data_
+- **Python** — 94% of postings  `███████████████████░`
+- **SQL** — 88% of postings  `██████████████████░░`
+- **Snowflake** — 83% of postings  `█████████████████░░░`
+- **Databricks** — 81% of postings  `████████████████░░░░`
+- **feature engineering** — 79% of postings  `████████████████░░░░`
+- **Redshift** — 79% of postings  `████████████████░░░░`
+- **Kafka** — 77% of postings  `███████████████░░░░░`
+- **A/B testing** — 77% of postings  `███████████████░░░░░`
+- **Airflow** — 75% of postings  `███████████████░░░░░`
+- **BigQuery** — 74% of postings  `███████████████░░░░░`
+- **fine-tuning** — 73% of postings  `███████████████░░░░░`
+- **Spark** — 72% of postings  `██████████████░░░░░░`
+- **AWS** — 71% of postings  `██████████████░░░░░░`
+- **Hive** — 71% of postings  `██████████████░░░░░░`
+- **Java** — 69% of postings  `██████████████░░░░░░`
+- **Azure** — 69% of postings  `██████████████░░░░░░`
+- **PyTorch** — 67% of postings  `█████████████░░░░░░░`
+- **TensorFlow** — 67% of postings  `█████████████░░░░░░░`
+- **dbt** — 67% of postings  `█████████████░░░░░░░`
+- **RAG** — 63% of postings  `█████████████░░░░░░░`
 
 ### Good to Have (15–40% of postings)
 
@@ -39,9 +58,9 @@ _Not enough data_
 | Level | Jobs | % | Typical Salary |
 |-------|------|---|----------------|
 | Fresher | 10 | 1% | ₹4–8 LPA |
-| Junior | 88 | 5% | ₹8–16 LPA |
-| Mid | 715 | 38% | ₹16–32 LPA |
-| Senior | 881 | 47% | ₹30–55 LPA |
+| Junior | 166 | 9% | ₹8–16 LPA |
+| Mid | 364 | 19% | ₹16–32 LPA |
+| Senior | 1013 | 54% | ₹30–55 LPA |
 | Staff | 176 | 9% | ₹55–90 LPA |
 
 ---
